@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bloom N Elevate · Wellness & creative club in Montréal</title>
+  <meta name="description" content="More than a wellness club. Pilates, run club and spin with professional instructors, paired with creative workshops (bouquets, snow globes, candles, bento cakes) at a new Montréal venue every time.">
+  <meta property="og:title" content="Bloom N Elevate · Move. Connect. Elevate.">
+  <meta property="og:description" content="Pilates, run club and spin, plus creative workshops, at a new Montréal venue every time. Reserve your spot.">
+  <meta property="og:type" content="website">
+  <!-- link-preview picture: needs the full web address; change it when the site moves to bloomnelevate.com -->
+  <meta property="og:image" content="https://techaniat.github.io/bloom-n-elevate/images/share-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FFF8F6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#events" data-i18n="nav.skip">Skip to events</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Bloom N Elevate">
+        <i data-icon="bow" class="brand-bow"></i>
+        <span class="brand-name">Bloom N Elevate</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#events" data-i18n="nav.events">Events</a>
+        <a href="#how" data-i18n="nav.how">How it works</a>
+        <a href="#activities" data-i18n="nav.activities">Activities</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang" id="langToggle" type="button" aria-label="Français">FR</button>
+        <a class="btn btn-sm nav-cta" href="#events" data-i18n="nav.book">Book a spot</a>
+        <button class="menu" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <i data-icon="bow" class="hero-bow" aria-hidden="true"></i>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Movement · Wellness · Creativity · Montréal</p>
+          <h1><span data-i18n="hero.title1">More than a</span> <em data-i18n="hero.title2">wellness club.</em></h1>
+          <p class="script hero-script" data-i18n="hero.script">Move. Connect. Elevate.</p>
+          <p class="lead" data-i18n="hero.lead">Pilates, run club and spin with professional instructors. Then we slow down and make something beautiful together: bouquets, snow globes, candles, bento cakes. A new Montréal venue every time, snacks included, new friends guaranteed.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#events" data-i18n="hero.cta1">See upcoming events</a>
+            <a class="btn btn-ghost" href="#how" data-i18n="hero.cta2">How it works</a>
+          </div>
+        </div>
+        <aside class="next-card" id="nextEvent" aria-live="polite"></aside>
+      </div>
+      <div class="wrap">
+        <ul class="polaroids" aria-hidden="true">
+          <li class="polaroid"><img src="images/polaroid-pilates.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.pilates">Pilates</span></li>
+          <li class="polaroid"><img src="images/polaroid-snow-globe.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.globe">Snow globes</span></li>
+          <li class="polaroid"><img src="images/polaroid-run.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.run">Run club</span></li>
+          <li class="polaroid"><img src="images/polaroid-bouquet.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.bouquet">Bouquet bar</span></li>
+          <li class="polaroid"><img src="images/polaroid-spin.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.spin">Spin</span></li>
+          <li class="polaroid"><img src="images/polaroid-candles.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.candle">Candle pouring</span></li>
+          <li class="polaroid"><img src="images/polaroid-bento.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.bento">Bento cakes</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="how.eyebrow">The concept</p>
+          <h2 data-i18n="how.title">One gathering, three good things</h2>
+        </div>
+        <div class="how-grid">
+          <article class="how-card reveal">
+            <img class="how-photo" src="images/how-move.jpg" alt="" width="900" height="620" loading="lazy">
+            <span class="how-num">01</span><i data-icon="pilates" class="how-icon"></i>
+            <h3 data-i18n="how.1t">Move</h3>
+            <p data-i18n="how.1p">Every gathering opens with a session led by a professional instructor: Pilates, a run club, spin and more. All levels welcome.</p>
+          </article>
+          <article class="how-card reveal">
+            <img class="how-photo" src="images/how-create.jpg" alt="" width="900" height="620" loading="lazy">
+            <span class="how-num">02</span><i data-icon="globe" class="how-icon"></i>
+            <h3 data-i18n="how.2t">Create</h3>
+            <p data-i18n="how.2p">Then we switch gears for a hands-on creative workshop. Every supply is included, and what you make goes home with you.</p>
+          </article>
+          <article class="how-card reveal">
+            <img class="how-photo" src="images/how-connect.jpg" alt="" width="900" height="620" loading="lazy">
+            <span class="how-num">03</span><i data-icon="heart" class="how-icon"></i>
+            <h3 data-i18n="how.3t">Connect</h3>
+            <p data-i18n="how.3p">Snacks, warm drinks, little gifts and a room full of new faces. This is the part everyone stays for.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" class="events">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="events.eyebrow">The calendar</p>
+          <h2 data-i18n="events.title">Upcoming & past events</h2>
+          <p class="section-sub" data-i18n="events.sub">Spots are limited at every venue. Reserve ahead to secure yours.</p>
+        </div>
+        <div class="events-toolbar">
+          <div class="tabs" role="tablist" aria-label="Events view">
+            <button role="tab" type="button" data-view="upcoming" aria-selected="true" data-i18n="tab.upcoming">Upcoming</button>
+            <button role="tab" type="button" data-view="calendar" aria-selected="false" data-i18n="tab.calendar">Calendar</button>
+            <button role="tab" type="button" data-view="past" aria-selected="false" data-i18n="tab.past">Past</button>
+          </div>
+          <div class="filters" aria-label="Filter">
+            <button type="button" class="chip active" data-filter="all" data-i18n="cat.all">All</button>
+            <button type="button" class="chip" data-filter="move" data-i18n="cat.move">Move</button>
+            <button type="button" class="chip" data-filter="create" data-i18n="cat.create">Create</button>
+          </div>
+        </div>
+        <div id="eventsView" class="events-view"></div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities" class="activities">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="act.eyebrow">What we do</p>
+          <h2 data-i18n="act.title">Sweat a little. Make something beautiful.</h2>
+        </div>
+        <div class="act-panels">
+          <div class="act-panel act-move reveal">
+            <h3 class="act-head"><span class="script" data-i18n="act.move">The movement</span></h3>
+            <ul class="act-list">
+              <li><i data-icon="pilates"></i><div><h4 data-i18n="act.pilates">Pilates</h4><p data-i18n="act.pilatesP">Mat Pilates for every level: core, posture, and that post-class glow.</p></div></li>
+              <li><i data-icon="run"></i><div><h4 data-i18n="act.run">Run club</h4><p data-i18n="act.runP">Easy social runs on the city's best routes, with a pace group for everyone.</p></div></li>
+              <li><i data-icon="bike"></i><div><h4 data-i18n="act.spin">Spin</h4><p data-i18n="act.spinP">High-energy rides with a great playlist, in partner studios.</p></div></li>
+              <li><i data-icon="sparkle"></i><div><h4 data-i18n="act.more">And more</h4><p data-i18n="act.moreP">Barre, yoga, stretch and mobility. We keep it fresh.</p></div></li>
+            </ul>
+          </div>
+          <div class="act-panel act-create reveal">
+            <h3 class="act-head"><span class="script" data-i18n="act.create">The creative workshop</span></h3>
+            <ul class="act-list">
+              <li><i data-icon="flower"></i><div><h4 data-i18n="act.bouquet">Bouquet bar</h4><p data-i18n="act.bouquetP">Build your own seasonal bouquet with a florist's guidance.</p></div></li>
+              <li><i data-icon="globe"></i><div><h4 data-i18n="act.globe">Snow globes</h4><p data-i18n="act.globeP">Tiny winter worlds, glitter and all. Yours to keep.</p></div></li>
+              <li><i data-icon="candle"></i><div><h4 data-i18n="act.candle">Candle pouring</h4><p data-i18n="act.candleP">Pick your scent, pour your wax, name your candle.</p></div></li>
+              <li><i data-icon="cake"></i><div><h4 data-i18n="act.bento">Bento cakes</h4><p data-i18n="act.bentoP">Pipe and decorate a mini cake, then eat it.</p></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMISE -->
+    <section class="promise">
+      <div class="wrap promise-grid">
+        <div class="promise-item reveal"><i data-icon="user"></i><h3 data-i18n="promise.1t">Professional instructors</h3><p data-i18n="promise.1p">Every session is led by a certified instructor in that discipline.</p></div>
+        <div class="promise-item reveal"><i data-icon="pin"></i><h3 data-i18n="promise.2t">A new venue every time</h3><p data-i18n="promise.2p">Studios, cafés, lofts and parks across Montréal. Discover the city with us.</p></div>
+        <div class="promise-item reveal"><i data-icon="gift"></i><h3 data-i18n="promise.3t">Everything included</h3><p data-i18n="promise.3p">Mats, materials, snacks and drinks. Just bring yourself.</p></div>
+        <div class="promise-item reveal"><i data-icon="heart"></i><h3 data-i18n="promise.4t">All levels welcome</h3><p data-i18n="promise.4p">Never done Pilates? Perfect. There's a modification for every body.</p></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+      <div class="wrap faq-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="faq.eyebrow">Good to know</p>
+          <h2 data-i18n="faq.title">Questions, answered</h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="wrap contact-inner">
+        <div class="contact-text reveal">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Say hi</p>
+          <h2 data-i18n="contact.title">Join the list, host us, or teach with us</h2>
+          <p data-i18n="contact.p">Get first dibs on new dates (they sell out), or tell us about your venue, studio or craft. We're always looking for partners in Montréal.</p>
+          <ul class="partner-list">
+            <li><i data-icon="pin"></i><span data-i18n="contact.venues">Venues: studios, cafés, lofts, rooftops</span></li>
+            <li><i data-icon="pilates"></i><span data-i18n="contact.instr">Instructors: Pilates, run, spin, barre, yoga</span></li>
+            <li><i data-icon="flower"></i><span data-i18n="contact.makers">Makers: florists, bakers, candle makers, artists</span></li>
+          </ul>
+        </div>
+        <form class="contact-form reveal" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <label><span data-i18n="form.name">Name</span><input name="name" required autocomplete="name"></label>
+          <label><span data-i18n="form.email">Email</span><input type="email" name="email" required autocomplete="email"></label>
+          <label><span data-i18n="form.type">I'm interested in…</span>
+            <select name="type" id="formType">
+              <option value="updates" data-i18n="form.t1">Getting first dibs on events</option>
+              <option value="venue" data-i18n="form.t2">Hosting an event at my venue</option>
+              <option value="instructor" data-i18n="form.t3">Teaching a class or workshop</option>
+              <option value="brand" data-i18n="form.t4">A brand partnership or sponsorship</option>
+            </select>
+          </label>
+          <label><span data-i18n="form.msg">Message (optional)</span><textarea name="message" rows="3"></textarea></label>
+          <label class="check"><input type="checkbox" name="consent" value="yes"><span data-i18n="form.consent">Yes, email me new event dates and announcements. I can unsubscribe anytime.</span></label>
+          <button class="btn btn-block" type="submit" data-i18n="form.send">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <i data-icon="bow" class="footer-bow"></i>
+        <p class="footer-name">Bloom N Elevate</p>
+        <p class="footer-tag" data-i18n="footer.tag">More than a wellness club.</p>
+      </div>
+      <div class="footer-links">
+        <a id="footIg" href="#" target="_blank" rel="noopener"><i data-icon="instagram"></i><span id="footIgHandle">Instagram</span></a>
+        <a id="footTt" href="#" target="_blank" rel="noopener" hidden><i data-icon="tiktok"></i><span>TikTok</span></a>
+        <a id="footMail" href="#"><i data-icon="mail"></i><span id="footMailText">Email</span></a>
+        <span class="footer-city"><i data-icon="pin"></i>Montréal, QC</span>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> Bloom N Elevate. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <span class="script">Move. Connect. Elevate.</span>
+    </div>
+  </footer>
+
+  <dialog id="eventModal" class="modal" aria-labelledby="modalTitle"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
