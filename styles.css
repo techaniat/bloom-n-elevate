@@ -42,6 +42,7 @@ section { padding: 104px 0; }
 .eyebrow { font-size: .76rem; letter-spacing: .24em; text-transform: uppercase; color: var(--rose-deep); font-weight: 500; margin-bottom: 14px; }
 .section-head { max-width: 720px; margin-bottom: 48px; }
 .section-sub { color: var(--muted); margin-top: 14px; font-size: 1.05rem; }
+#about .section-sub { font-size: 1.15rem; max-width: 640px; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--wine); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 100; }
 .skip:focus { left: 8px; }
 :focus-visible { outline: 2.5px solid var(--rose-deep); outline-offset: 3px; border-radius: 6px; }
@@ -95,13 +96,13 @@ section { padding: 104px 0; }
     radial-gradient(50% 60% at 0% 100%, rgba(248, 221, 227, .9), transparent 70%),
     var(--cream); }
 .hero-bow { position: absolute; width: 760px; height: 400px; right: -180px; top: -40px; color: rgba(194, 86, 118, .09); pointer-events: none; }
-.hero-inner { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
+.hero-inner { position: relative; max-width: 880px; margin: 0 auto; text-align: center; }
 .hero h1 { font-size: clamp(3.2rem, 7.2vw, 6.1rem); font-weight: 600; line-height: .95; color: var(--wine); }
 .hero h1 em { font-style: italic; font-weight: 500; color: var(--rose-deep); display: block; }
 .hero-script { font-size: clamp(2rem, 3.6vw, 2.9rem); margin: 18px 0 22px; line-height: 1.2; }
 .lead { font-size: 1.12rem; color: var(--muted); max-width: 560px; }
 .lead-2 { margin-top: 14px; }
-.hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; justify-content: center; }
 
 .next-card { position: relative; background: var(--white); border-radius: 30px; padding: 32px 30px 30px; box-shadow: var(--shadow); border: 1px solid var(--line); }
 .next-card::before { content: ""; position: absolute; inset: 10px; border: 1px dashed var(--blush-2); border-radius: 22px; pointer-events: none; }
@@ -233,6 +234,20 @@ section { padding: 104px 0; }
 .faq-item[open] summary b::after { transform: rotate(0); }
 .faq-item p { padding: 0 0 22px; color: var(--muted); max-width: 640px; }
 
+/* next-event pop-up */
+.promo { border: 0; padding: 0; background: transparent; width: min(440px, calc(100vw - 28px)); max-height: calc(100vh - 28px); max-height: calc(100dvh - 28px); overflow: auto; border-radius: 30px; }
+.promo::backdrop { background: rgba(58, 30, 39, .45); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
+.promo[open] { animation: pop .32s cubic-bezier(.2, .9, .3, 1.2); }
+.promo .next-card { box-shadow: none; }
+.promo-close { z-index: 2; top: 20px; right: 20px; box-shadow: 0 4px 14px -6px rgba(58, 30, 39, .5); }
+
+/* "see more" arrow */
+.promise { position: relative; }
+.scroll-more { display: grid; place-items: center; width: 52px; height: 52px; margin: 48px auto 0; border-radius: 50%; border: 1.5px solid var(--line); background: var(--cream); color: var(--rose-deep); animation: nudge 1.8s ease-in-out infinite; }
+.scroll-more:hover { border-color: var(--rose-deep); }
+.scroll-more .ic { width: 22px; height: 22px; }
+@keyframes nudge { 50% { transform: translateY(6px); } }
+
 /* idea box */
 .ideas { padding-top: 0; }
 .idea-card { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; background: var(--blush); border-radius: 30px; padding: 52px 56px; }
@@ -360,14 +375,12 @@ section { padding: 104px 0; }
   html { scroll-behavior: auto; }
   .strip-track { animation: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
-  .modal[open] { animation: none; }
+  .modal[open], .promo[open], .scroll-more { animation: none; }
   .polaroid { transition: none; }
 }
 
 /* responsive */
 @media (max-width: 1020px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 48px; }
-  .next-card { max-width: 560px; }
   .promise-grid { grid-template-columns: 1fr 1fr; }
   .faq-inner, .contact-inner { grid-template-columns: 1fr; gap: 32px; }
   .faq-inner .section-head { position: static; }

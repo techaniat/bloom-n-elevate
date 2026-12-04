@@ -8,18 +8,18 @@
   /* ------------------------------------------------------------------ text */
   const I18N = {
     en: {
-      "nav.skip": "Skip to events", "nav.events": "Events", "nav.how": "How it works",
+      "nav.skip": "Skip to events", "nav.events": "Events", "nav.how": "Who we are",
       "nav.faq": "FAQ", "nav.ideas": "Ideas", "nav.contact": "Contact", "nav.book": "Book a spot",
       "hero.eyebrow": "Movement · Wellness · Creativity · Montréal",
       "hero.title1": "More than a", "hero.title2": "wellness club.", "hero.script": "Move. Connect. Elevate.",
-      "hero.lead": "Pilates, dance, spin and much more: a different workout every time, so you take care of your body while having fun. After each workout, we relax and socialize over a creative activity.",
-      "hero.lead2": "Our purpose is to help you girls take care of not only your body, but your mind too. You deserve an escape every couple of weeks from your problems. Goodie bags and snacks included, and you leaving happy is guaranteed.",
-      "hero.cta1": "See upcoming events", "hero.cta2": "How it works",
+      "hero.cta1": "See upcoming events", "hero.cta2": "Who we are",
       "strip": ["Pilates", "Dance", "Spin", "Snow globes", "Bento cakes", "Bouquets", "Goodie bags", "New friends", "And much more"],
-      "how.eyebrow": "The concept", "how.title": "Stretch your body, expand your mind",
-      "how.1t": "Move", "how.1p": "Every gathering opens with a workout led by a professional instructor. The sport changes each time: mostly Pilates, plus dance, spin and much more. All levels welcome.",
-      "how.2t": "Create", "how.2p": "Then we relax with a creative activity, like snow globes, bento cake decorating, bouquet making and much more, picked from what most of you love. Every supply is included.",
-      "how.3t": "Connect", "how.3p": "Snacks, a goodie bag and a room full of new friends. This is the part everyone stays for.",
+      "how.eyebrow": "Who we are", "how.title": "Stretch your body, expand your mind",
+      "about.p": "Our purpose is to help you girls take care of not only your body, but your mind too. You deserve an escape every couple of weeks from your problems, and you leaving happy is guaranteed.",
+      "how.1t": "Move", "how.1p": "A different workout every time: Pilates, dance, spin and much more, so you take care of your body while having fun.",
+      "how.2t": "Create", "how.2p": "After each workout, we relax and socialize over a creative activity: snow globes, bento cake decorating, bouquet making and much more, picked from what most of you love.",
+      "how.3t": "Connect", "how.3p": "A room full of new friends, good conversations and that post-workout glow. This is the part everyone stays for.",
+      "more": "See more",
       "events.eyebrow": "Our gatherings", "events.title": "Upcoming & past events",
       "events.sub": "Spots are limited at every venue. Reserve ahead to secure yours.",
       "tab.all": "All", "tab.upcoming": "Upcoming", "tab.calendar": "Calendar", "tab.past": "Past",
@@ -45,7 +45,7 @@
       "m.soon": "Booking opens soon. Join the list and you'll hear first, before it's announced publicly.",
       "m.soldout": "This one is sold out. Join the waitlist and we'll reach out if a spot opens up.",
       "m.addcal": "Add to calendar", "m.share": "Share", "m.close": "Close",
-      "policy.cancel": "Cancellation: full refund up to 72 hours before the event. After that, you can give your spot to a friend or get 50% off a future event. We take cancellations seriously: we put a lot of time into planning each gathering and buy the materials for every person who signs up.",
+      "policy.cancel": "Cancellation: no refunds. You can transfer your ticket to a friend, or get half of your ticket's value toward a future event of your choice. Exceptions may apply. For more info, email or DM us!",
       "policy.waiver": "Waiver: movement sessions involve physical activity. By booking, you confirm you're able to participate, will tell the instructor about any injury or pregnancy, and take part at your own risk.",
       "toast.copied": "Link copied", "toast.agree": "Please accept the policy first",
       "toast.preview": "Preview only: this works once the site is live on its own address.",
@@ -64,9 +64,9 @@
         ["What's included in my ticket?", "The workout, every material for the creative activity, snacks, drinks and a goodie bag. Whatever you make goes home with you. Each event page lists exactly what's included."],
         ["Where do events happen?", "Somewhere new every time: studios, cafés, lofts and parks around Montréal. The venue is on the event page, or emailed to ticket holders before the event when it's a surprise."],
         ["I'm a total beginner. Can I come?", "Yes! Our instructors offer modifications for every level. Let us know about injuries or pregnancy when you book, and tell your instructor when you arrive."],
-        ["What should I bring?", "Comfy clothes you can move in and a water bottle. Grip socks are great for Pilates if you have them. All materials are provided. If there's anything to bring, the event page will say."],
+        ["What should I bring?", "Comfy clothes you can move in and a water bottle. All materials are provided. If there's anything to bring, the event page will say."],
         ["Can I come alone?", "Of course! The whole point is meeting new people. We start every gathering with a quick icebreaker so nobody stays a stranger for long."],
-        ["What's the cancellation policy?", "Full refund up to 72 hours before the event. After that, you can give your spot to a friend or get 50% off a future event. We take cancellations seriously: we put a lot of time into planning each gathering and buy the materials for every person who signs up."],
+        ["What's the cancellation policy?", "No refunds. You can transfer your ticket to a friend, or get half of your ticket's value toward a future event of your choice. Exceptions may apply. For more info, email or DM us!"],
         ["Can I book for friends or give a spot as a gift?", "Yes. Choose how many spots you want at checkout. For gifts, send us a message and we'll help."],
         ["Are events in English or French?", "Both. Everyone is welcome, and our hosts are happy to switch languages."]
       ],
@@ -90,18 +90,18 @@
       "footer.tag": "Make ordinary days feel extraordinary.", "footer.rights": "All rights reserved."
     },
     fr: {
-      "nav.skip": "Aller aux événements", "nav.events": "Événements", "nav.how": "Le concept",
+      "nav.skip": "Aller aux événements", "nav.events": "Événements", "nav.how": "Qui on est",
       "nav.faq": "FAQ", "nav.ideas": "Idées", "nav.contact": "Contact", "nav.book": "Réserver",
       "hero.eyebrow": "Mouvement · Bien-être · Créativité · Montréal",
       "hero.title1": "Plus qu'un", "hero.title2": "club bien-être.", "hero.script": "Bouger. Connecter. S'élever.",
-      "hero.lead": "Pilates, danse, spinning et bien plus : une activité physique différente chaque fois, pour prendre soin de ton corps tout en t'amusant. Après chaque entraînement, on se détend et on socialise autour d'une activité créative.",
-      "hero.lead2": "Notre mission : t'aider à prendre soin non seulement de ton corps, mais aussi de ton esprit. Tu mérites de t'évader de tes soucis toutes les deux ou trois semaines. Sacs-cadeaux et collations inclus, et tu repartiras heureuse, c'est garanti.",
-      "hero.cta1": "Voir les événements", "hero.cta2": "Le concept",
+      "hero.cta1": "Voir les événements", "hero.cta2": "Qui on est",
       "strip": ["Pilates", "Danse", "Spinning", "Boules à neige", "Gâteaux bento", "Bouquets", "Sacs-cadeaux", "Nouvelles amitiés", "Et bien plus"],
-      "how.eyebrow": "Le concept", "how.title": "Étire ton corps, ouvre ton esprit",
-      "how.1t": "Bouger", "how.1p": "Chaque rencontre commence par un entraînement animé par une personne instructrice professionnelle. Le sport change chaque fois : surtout du Pilates, mais aussi de la danse, du spinning et bien plus. Tous niveaux bienvenus.",
-      "how.2t": "Créer", "how.2p": "Ensuite, on se détend avec une activité créative, comme des boules à neige, la décoration de gâteaux bento, la confection de bouquets et bien plus, choisie selon ce que la majorité d'entre vous préfère. Tout le matériel est fourni.",
-      "how.3t": "Connecter", "how.3p": "Des collations, un sac-cadeau et une salle remplie de nouvelles amies. C'est la partie pour laquelle tout le monde reste.",
+      "how.eyebrow": "Qui on est", "how.title": "Étire ton corps, ouvre ton esprit",
+      "about.p": "Notre mission : t'aider à prendre soin non seulement de ton corps, mais aussi de ton esprit. Tu mérites de t'évader de tes soucis toutes les deux ou trois semaines, et tu repartiras heureuse, c'est garanti.",
+      "how.1t": "Bouger", "how.1p": "Une activité physique différente chaque fois : Pilates, danse, spinning et bien plus, pour prendre soin de ton corps tout en t'amusant.",
+      "how.2t": "Créer", "how.2p": "Après chaque entraînement, on se détend et on socialise autour d'une activité créative : boules à neige, décoration de gâteaux bento, confection de bouquets et bien plus, choisie selon ce que la majorité d'entre vous préfère.",
+      "how.3t": "Connecter", "how.3p": "Une salle remplie de nouvelles amies, de belles conversations et l'effet « glow » d'après l'entraînement. C'est la partie pour laquelle tout le monde reste.",
+      "more": "Voir la suite",
       "events.eyebrow": "Nos rencontres", "events.title": "Événements à venir et passés",
       "events.sub": "Les places sont limitées à chaque lieu. Réserve à l'avance pour garantir la tienne.",
       "tab.all": "Tout", "tab.upcoming": "À venir", "tab.calendar": "Calendrier", "tab.past": "Passés",
@@ -127,7 +127,7 @@
       "m.soon": "Les réservations ouvrent bientôt. Inscris-toi à la liste pour l'apprendre en premier, avant l'annonce publique.",
       "m.soldout": "Cet événement est complet. Inscris-toi à la liste d'attente et on te contactera si une place se libère.",
       "m.addcal": "Ajouter au calendrier", "m.share": "Partager", "m.close": "Fermer",
-      "policy.cancel": "Annulation : remboursement complet jusqu'à 72 heures avant l'événement. Ensuite, tu peux donner ta place à une amie ou obtenir 50 % de rabais sur un prochain événement. On prend les annulations au sérieux : on consacre beaucoup de temps à planifier chaque rencontre et on achète le matériel pour chaque personne inscrite.",
+      "policy.cancel": "Annulation : aucun remboursement. Tu peux transférer ton billet à une amie, ou obtenir la moitié de sa valeur pour un prochain événement de ton choix. Des exceptions peuvent s'appliquer. Pour plus d'infos, écris-nous par courriel ou en DM !",
       "policy.waiver": "Décharge : les séances comportent de l'activité physique. En réservant, tu confirmes être apte à participer, tu informeras l'instructeur·rice de toute blessure ou grossesse, et tu participes à tes propres risques.",
       "toast.copied": "Lien copié", "toast.agree": "Merci d'accepter la politique d'abord",
       "toast.preview": "Aperçu seulement : ceci fonctionnera une fois le site en ligne à sa propre adresse.",
@@ -146,9 +146,9 @@
         ["Qu'est-ce qui est inclus dans mon billet ?", "L'entraînement, tout le matériel de l'activité créative, les collations, les boissons et un sac-cadeau. Ta création repart avec toi. Chaque page d'événement détaille ce qui est inclus."],
         ["Où ont lieu les événements ?", "Dans un nouvel endroit chaque fois : studios, cafés, lofts et parcs de Montréal. Le lieu est indiqué sur la page de l'événement, ou envoyé par courriel aux personnes inscrites quand c'est une surprise."],
         ["Je suis débutante. Est-ce que je peux venir ?", "Oui ! Nos instructeur·rice·s proposent des variantes pour tous les niveaux. Indique-nous toute blessure ou grossesse en réservant, et parles-en à ton instructeur·rice à ton arrivée."],
-        ["Qu'est-ce que j'apporte ?", "Des vêtements confortables et une bouteille d'eau. Des bas antidérapants sont parfaits pour le Pilates si tu en as. Tout le matériel est fourni. S'il y a quelque chose à apporter, la page de l'événement l'indiquera."],
+        ["Qu'est-ce que j'apporte ?", "Des vêtements confortables et une bouteille d'eau. Tout le matériel est fourni. S'il y a quelque chose à apporter, la page de l'événement l'indiquera."],
         ["Est-ce que je peux venir seule ?", "Bien sûr ! Le but est justement de rencontrer du monde. Chaque rencontre commence par un petit brise-glace pour que personne ne reste une inconnue longtemps."],
-        ["Quelle est la politique d'annulation ?", "Remboursement complet jusqu'à 72 heures avant l'événement. Ensuite, tu peux donner ta place à une amie ou obtenir 50 % de rabais sur un prochain événement. On prend les annulations au sérieux : on consacre beaucoup de temps à planifier chaque rencontre et on achète le matériel pour chaque personne inscrite."],
+        ["Quelle est la politique d'annulation ?", "Aucun remboursement. Tu peux transférer ton billet à une amie, ou obtenir la moitié de sa valeur pour un prochain événement de ton choix. Des exceptions peuvent s'appliquer. Pour plus d'infos, écris-nous par courriel ou en DM !"],
         ["Puis-je réserver pour des amies ou offrir une place ?", "Oui. Choisis le nombre de places au paiement. Pour un cadeau, écris-nous et on t'aidera."],
         ["Les événements sont-ils en anglais ou en français ?", "Les deux. Tout le monde est bienvenu, et nos hôtes passent volontiers d'une langue à l'autre."]
       ],
@@ -198,7 +198,8 @@
     mail: '<svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>',
     close: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     chevL: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
-    chevR: '<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>'
+    chevR: '<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
+    chevD: '<svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>'
   };
   const icon = (n) => `<span class="ic ic-${n}" aria-hidden="true">${P[n] || ""}</span>`;
 
@@ -284,6 +285,7 @@
     document.documentElement.lang = lang === "fr" ? "fr-CA" : "en";
     $$("[data-i18n]").forEach((el) => { const v = t(el.dataset.i18n); if (typeof v === "string") el.textContent = v; });
     $$("[data-i18n-ph]").forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
+    $$("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
     const lt = $("#langToggle");
     lt.textContent = lang === "fr" ? "EN" : "FR";
     lt.setAttribute("aria-label", lang === "fr" ? "English" : "Français");
@@ -315,7 +317,7 @@
     el.innerHTML = `
       ${e.image ? `<img class="nc-cover" src="${esc(e.image)}" alt="" width="1200" height="720">` : ""}
       <p class="nc-label">${icon("sparkle")}${esc(t("next.label"))}${e.sample ? ` <span class="tag tag-sample">${esc(t("sample"))}</span>` : ""}</p>
-      <h3 class="nc-title">${esc(L(e.title))}</h3>
+      <h3 class="nc-title" id="promoTitle">${esc(L(e.title))}</h3>
       <p class="nc-tagline script">${esc(L(e.tagline))}</p>
       <p class="nc-date">${icon("cal")}<span>${esc(fmtDate(e))}${e.start ? " · " + esc(fmtTime(e)) : ""}</span></p>
       <p class="nc-date">${icon("pin")}<span>${esc(venueLine(e))}</span></p>
@@ -555,10 +557,11 @@
 
   /* ------------------------------------------------------------- events */
   document.addEventListener("click", (ev) => {
-    const el = ev.target.closest("[data-open],[data-close],[data-cal],[data-ics],[data-share],[data-book],[data-notify],[data-view]");
+    const el = ev.target.closest("[data-open],[data-close],[data-promo-close],[data-cal],[data-ics],[data-share],[data-book],[data-notify],[data-view]");
     if (!el) return;
     const ds = el.dataset;
-    if (ds.open) { openEvent(ds.open); return; }
+    if (ds.open) { if (promo().open) promo().close(); openEvent(ds.open); return; }
+    if ("promoClose" in ds) { promo().close(); return; }
     if ("close" in ds) { closeModal(); return; }
     if (ds.cal) { calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth() + Number(ds.cal), 1); renderEvents(); return; }
     if (ds.ics) { downloadIcs(ALL.find((e) => e.id === ds.ics)); return; }
@@ -576,6 +579,20 @@
   document.addEventListener("change", (ev) => {
     if (ev.target.id === "agree") $("#reserveBtn").setAttribute("aria-disabled", String(!ev.target.checked));
   });
+
+  /* ---------------------------------------------------- next-event pop-up */
+  // shown once per visit when there's an upcoming gathering; closes with ✕, Esc or a tap outside
+  const promo = () => $("#promo");
+  const promoSeen = {
+    get: () => { try { return sessionStorage.getItem("bne-promo"); } catch { return "1"; } },
+    set: () => { try { sessionStorage.setItem("bne-promo", "1"); } catch { /* not saved */ } },
+  };
+  function maybeShowPromo() {
+    if (promoSeen.get() || !upcomingList().length || typeof promo().showModal !== "function") return;
+    setTimeout(() => { if (!dlg().open && !promo().open) promo().showModal(); }, 1200);
+  }
+  promo().addEventListener("close", () => promoSeen.set());
+  promo().addEventListener("click", (ev) => { if (ev.target === ev.currentTarget) promo().close(); });
 
   // close the dialog by clicking the backdrop
   $("#eventModal").addEventListener("click", (ev) => { if (ev.target === ev.currentTarget) closeModal(); });
@@ -672,5 +689,7 @@
     showThanks();
   } else if (location.hash.startsWith("#event=")) {
     openEvent(decodeURIComponent(location.hash.slice(7)));
+  } else {
+    maybeShowPromo();
   }
 })();
