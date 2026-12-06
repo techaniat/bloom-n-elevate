@@ -3,14 +3,22 @@
   "use strict";
 
   const SITE = window.SITE || {};
+  // index.html = "home", about.html = "about", events.html = "events" (set on <body data-page>)
+  const PAGE = document.body.dataset.page || "home";
+  // "Who we are" and the events used to be sections of the home page: send old links to their pages
+  if (PAGE === "home") {
+    const moved = { "#about": "about.html", "#how": "about.html", "#events": "events.html" }[location.hash];
+    if (moved) { location.replace(moved); return; }
+  }
   const ALL = (window.EVENTS || []).filter((e) => SITE.showSampleEvents || !e.sample);
 
   /* ------------------------------------------------------------------ text */
   const I18N = {
     en: {
-      "nav.skip": "Skip to events", "nav.events": "Events", "nav.how": "Who we are",
+      "nav.skip": "Skip to content", "nav.events": "Events", "nav.how": "Who we are",
       "nav.faq": "FAQ", "nav.ideas": "Ideas", "nav.contact": "Contact", "nav.book": "Book a spot",
-      "hero.eyebrow": "Movement · Wellness · Creativity · Montréal",
+      "title.home": "Bloom N Elevate · Wellness & creative club in Montréal", "title.about": "Who we are · Bloom N Elevate", "title.events": "Events · Bloom N Elevate",
+      "hero.eyebrow": "Movement · Wellness · Creativity · Montréal",
       "hero.title1": "More than a", "hero.title2": "wellness club.", "hero.script": "Move. Connect. Elevate.",
       "hero.cta1": "See upcoming events", "hero.cta2": "Who we are",
       "strip": ["Pilates", "Dance", "Spin", "Snow globes", "Bento cakes", "Bouquets", "Goodie bags", "New friends", "And much more"],
@@ -90,9 +98,10 @@
       "footer.tag": "Make ordinary days feel extraordinary.", "footer.rights": "All rights reserved."
     },
     fr: {
-      "nav.skip": "Aller aux événements", "nav.events": "Événements", "nav.how": "Qui on est",
+      "nav.skip": "Aller au contenu", "nav.events": "Événements", "nav.how": "Qui on est",
       "nav.faq": "FAQ", "nav.ideas": "Idées", "nav.contact": "Contact", "nav.book": "Réserver",
-      "hero.eyebrow": "Mouvement · Bien-être · Créativité · Montréal",
+      "title.home": "Bloom N Elevate · Club bien-être et créatif à Montréal", "title.about": "Qui on est · Bloom N Elevate", "title.events": "Événements · Bloom N Elevate",
+      "hero.eyebrow": "Mouvement · Bien-être · Créativité · Montréal",
       "hero.title1": "Plus qu'un", "hero.title2": "club bien-être.", "hero.script": "Bouger. Connecter. S'élever.",
       "hero.cta1": "Voir les événements", "hero.cta2": "Qui on est",
       "strip": ["Pilates", "Danse", "Spinning", "Boules à neige", "Gâteaux bento", "Bouquets", "Sacs-cadeaux", "Nouvelles amitiés", "Et bien plus"],
@@ -289,10 +298,11 @@
     const lt = $("#langToggle");
     lt.textContent = lang === "fr" ? "EN" : "FR";
     lt.setAttribute("aria-label", lang === "fr" ? "English" : "Français");
-    const items = t("strip");
-    const row = items.map((s) => `<span>${esc(s)}</span><i>✿</i>`).join("");
-    $("#strip").innerHTML = row + row;
-    $("#faqList").innerHTML = t("faq").map(([q, a], i) =>
+    document.title = t("title." + PAGE);
+    const strip = $("#strip");
+    if (strip) { const row = t("strip").map((s) => `<span>${esc(s)}</span><i>✿</i>`).join(""); strip.innerHTML = row + row; }
+    const faq = $("#faqList");
+    if (faq) faq.innerHTML = t("faq").map(([q, a], i) =>
       `<details class="faq-item"${i === 0 ? " open" : ""}><summary><span>${esc(q)}</span><b aria-hidden="true"></b></summary><p>${esc(a)}</p></details>`).join("");
   }
 
@@ -306,6 +316,7 @@
     const e = ups.find((x) => !x.sample) || ups[0];
     const el = $("#nextEvent");
     clearInterval(countdownTimer);
+    if (!el) return;
     if (!e) {
       el.innerHTML = `<p class="nc-label">${esc(t("next.label"))}</p><h3 class="nc-title">${esc(t("next.none"))}</h3>
         <a class="btn btn-block" href="${esc(SITE.instagram)}" target="_blank" rel="noopener">${esc(t("btn.follow"))}</a>`;
@@ -419,6 +430,7 @@
 
   function renderEvents() {
     const host = $("#eventsView");
+    if (!host) return;
     $$(".tabs [role=tab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === view)));
     // the calendar view is kept for later: add a tab with data-view="calendar" in index.html to show it again
     if (view === "calendar") { host.innerHTML = renderCalendar(); return; }
@@ -440,7 +452,7 @@
     }
     if (a.key === "soon") {
       return `<div class="book book-muted"><p>${esc(t("m.soon"))}</p>
-        <div class="book-row"><a class="btn" href="#contact" data-notify>${esc(t("btn.notify"))}</a>
+        <div class="book-row"><a class="btn" href="${PAGE === "home" ? "" : "./"}#contact" data-notify>${esc(t("btn.notify"))}</a>
         <a class="btn btn-ghost" href="${esc(SITE.instagram)}" target="_blank" rel="noopener">${icon("instagram")}${esc(t("btn.follow"))}</a></div></div>`;
     }
     return `<div class="book">
@@ -560,14 +572,14 @@
     const el = ev.target.closest("[data-open],[data-close],[data-promo-close],[data-cal],[data-ics],[data-share],[data-book],[data-notify],[data-view]");
     if (!el) return;
     const ds = el.dataset;
-    if (ds.open) { if (promo().open) promo().close(); openEvent(ds.open); return; }
+    if (ds.open) { if (promo() && promo().open) promo().close(); openEvent(ds.open); return; }
     if ("promoClose" in ds) { promo().close(); return; }
     if ("close" in ds) { closeModal(); return; }
     if (ds.cal) { calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth() + Number(ds.cal), 1); renderEvents(); return; }
     if (ds.ics) { downloadIcs(ALL.find((e) => e.id === ds.ics)); return; }
     if (ds.share) { share(ALL.find((e) => e.id === ds.share)); return; }
     if (ds.view) { view = ds.view; renderEvents(); return; }
-    if ("notify" in ds) { closeModal(); $("#formType").value = "updates"; return; }
+    if ("notify" in ds) { closeModal(); const ft = $("#formType"); if (ft) ft.value = "updates"; return; }
     if (ds.book) {
       const e = ALL.find((x) => x.id === ds.book);
       if (!$("#agree").checked) { toast(t("toast.agree")); $("#agree").focus(); return; }
@@ -588,11 +600,13 @@
     set: () => { try { sessionStorage.setItem("bne-promo", "1"); } catch { /* not saved */ } },
   };
   function maybeShowPromo() {
-    if (promoSeen.get() || !upcomingList().length || typeof promo().showModal !== "function") return;
+    if (!promo() || promoSeen.get() || !upcomingList().length || typeof promo().showModal !== "function") return;
     setTimeout(() => { if (!dlg().open && !promo().open) promo().showModal(); }, 1200);
   }
-  promo().addEventListener("close", () => promoSeen.set());
-  promo().addEventListener("click", (ev) => { if (ev.target === ev.currentTarget) promo().close(); });
+  if (promo()) {
+    promo().addEventListener("close", () => promoSeen.set());
+    promo().addEventListener("click", (ev) => { if (ev.target === ev.currentTarget) promo().close(); });
+  }
 
   // close the dialog by clicking the backdrop
   $("#eventModal").addEventListener("click", (ev) => { if (ev.target === ev.currentTarget) closeModal(); });
@@ -609,11 +623,12 @@
   });
 
   const menuBtn = $("#menuToggle");
-  menuBtn.addEventListener("click", () => {
-    const open = document.body.classList.toggle("menu-open");
-    menuBtn.setAttribute("aria-expanded", String(open));
-  });
-  $$("#navLinks a").forEach((a) => a.addEventListener("click", () => { document.body.classList.remove("menu-open"); menuBtn.setAttribute("aria-expanded", "false"); }));
+  const setMenu = (open) => { document.body.classList.toggle("menu-open", open); menuBtn.setAttribute("aria-expanded", String(open)); };
+  menuBtn.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
+  $$("#navLinks a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && document.body.classList.contains("menu-open")) { setMenu(false); menuBtn.focus(); } });
+  // the phone menu is not needed once the screen is wide enough to show the links
+  matchMedia("(min-width: 960px)").addEventListener?.("change", (m) => { if (m.matches) setMenu(false); });
 
   window.addEventListener("scroll", () => $("#nav").classList.toggle("scrolled", window.scrollY > 10), { passive: true });
 
@@ -639,7 +654,7 @@
     toast(t("form.mail"));
   }
 
-  $("#contactForm").addEventListener("submit", (ev) => {
+  if ($("#contactForm")) $("#contactForm").addEventListener("submit", (ev) => {
     ev.preventDefault();
     const f = ev.currentTarget, d = new FormData(f), sel = $("#formType");
     const type = sel.options[sel.selectedIndex].text;
@@ -652,7 +667,7 @@
     ]);
   });
 
-  $("#ideaForm").addEventListener("submit", (ev) => {
+  if ($("#ideaForm")) $("#ideaForm").addEventListener("submit", (ev) => {
     ev.preventDefault();
     const f = ev.currentTarget, d = new FormData(f);
     sendForm(f, `Bloom N Elevate · ${t("mail.idea")}`, [String(d.get("idea") || ""), d.get("name") ? `\n— ${d.get("name")}` : ""]);

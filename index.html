@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Bloom N Elevate · Wellness & creative club in Montréal</title>
   <meta name="description" content="More than a wellness club. Pilates, dance, spin and much more with professional instructors, followed by a creative activity to relax and socialize, at a new Montréal venue every time. Goodie bags and snacks included.">
   <meta property="og:title" content="Bloom N Elevate · Move. Connect. Elevate.">
@@ -17,56 +17,58 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#FFF8F6">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Bloom N Elevate">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-  <a class="skip" href="#events" data-i18n="nav.skip">Skip to events</a>
+<body data-page="home">
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
 
+  <!-- The menu is the same on every page (index.html, about.html, events.html): change it in all three. -->
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Bloom N Elevate">
+      <a class="brand" href="./" aria-label="Bloom N Elevate">
         <i data-icon="bow" class="brand-bow"></i>
         <span class="brand-name">Bloom N Elevate</span>
       </a>
       <nav class="nav-links" id="navLinks" aria-label="Main">
-        <a href="#about" data-i18n="nav.how">Who we are</a>
-        <a href="#events" data-i18n="nav.events">Events</a>
+        <a href="about.html" data-i18n="nav.how">Who we are</a>
+        <a href="events.html" data-i18n="nav.events">Events</a>
         <a href="#ideas" data-i18n="nav.ideas">Ideas</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a class="btn btn-block menu-book" href="events.html" data-i18n="nav.book">Book a spot</a>
       </nav>
       <div class="nav-actions">
         <button class="lang" id="langToggle" type="button" aria-label="Français">FR</button>
-        <a class="btn btn-sm nav-cta" href="#events" data-i18n="nav.book">Book a spot</a>
+        <a class="btn btn-sm nav-cta" href="events.html" data-i18n="nav.book">Book a spot</a>
         <button class="menu" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
       </div>
     </div>
   </header>
 
-  <main id="top">
+  <main id="main">
     <!-- HERO -->
     <section class="hero">
       <i data-icon="bow" class="hero-bow" aria-hidden="true"></i>
       <div class="wrap hero-inner">
-        <div class="hero-text">
-          <p class="eyebrow" data-i18n="hero.eyebrow">Movement · Wellness · Creativity · Montréal</p>
-          <h1><span data-i18n="hero.title1">More than a</span> <em data-i18n="hero.title2">wellness club.</em></h1>
-          <p class="script hero-script" data-i18n="hero.script">Move. Connect. Elevate.</p>
-          <div class="hero-cta">
-            <a class="btn" href="#events" data-i18n="hero.cta1">See upcoming events</a>
-            <a class="btn btn-ghost" href="#about" data-i18n="hero.cta2">Who we are</a>
-          </div>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Movement · Wellness · Creativity · Montréal</p>
+        <h1><span data-i18n="hero.title1">More than a</span> <em data-i18n="hero.title2">wellness club.</em></h1>
+        <p class="script hero-script" data-i18n="hero.script">Move. Connect. Elevate.</p>
+        <div class="hero-cta">
+          <a class="btn" href="events.html" data-i18n="hero.cta1">See upcoming events</a>
+          <a class="btn btn-ghost" href="about.html" data-i18n="hero.cta2">Who we are</a>
         </div>
       </div>
       <div class="wrap">
         <ul class="polaroids" aria-hidden="true">
-          <li class="polaroid"><img src="images/polaroid-pilates.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.pilates">Pilates</span></li>
-          <li class="polaroid"><img src="images/polaroid-snow-globe.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.globe">Snow globes</span></li>
-          <li class="polaroid"><img src="images/polaroid-dance.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.dance">Dance</span></li>
+          <li class="polaroid"><img src="images/polaroid-pilates.jpg" alt="" width="600" height="600"><span data-i18n="act.pilates">Pilates</span></li>
+          <li class="polaroid"><img src="images/polaroid-snow-globe.jpg" alt="" width="600" height="600"><span data-i18n="act.globe">Snow globes</span></li>
+          <li class="polaroid"><img src="images/polaroid-dance.jpg" alt="" width="600" height="600"><span data-i18n="act.dance">Dance</span></li>
           <li class="polaroid"><img src="images/polaroid-bouquet.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.bouquet">Bouquets</span></li>
           <li class="polaroid"><img src="images/polaroid-spin.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.spin">Spin</span></li>
           <li class="polaroid"><img src="images/polaroid-candles.jpg" alt="" width="600" height="600" loading="lazy"><span data-i18n="act.candle">Candles</span></li>
@@ -78,37 +80,6 @@
     <!-- MARQUEE -->
     <div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
 
-    <!-- HOW IT WORKS -->
-    <section id="about" class="how">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="how.eyebrow">Who we are</p>
-          <h2 data-i18n="how.title">Stretch your body, expand your mind</h2>
-          <p class="section-sub" data-i18n="about.p">Our purpose is to help you girls take care of not only your body, but your mind too. You deserve an escape every couple of weeks from your problems, and you leaving happy is guaranteed.</p>
-        </div>
-        <div class="how-grid">
-          <article class="how-card reveal">
-            <img class="how-photo" src="images/how-move.jpg" alt="" width="900" height="620" loading="lazy">
-            <span class="how-num">01</span><i data-icon="pilates" class="how-icon"></i>
-            <h3 data-i18n="how.1t">Move</h3>
-            <p data-i18n="how.1p">A different workout every time: Pilates, dance, spin and much more, so you take care of your body while having fun.</p>
-          </article>
-          <article class="how-card reveal">
-            <img class="how-photo" src="images/how-create.jpg" alt="" width="900" height="620" loading="lazy">
-            <span class="how-num">02</span><i data-icon="globe" class="how-icon"></i>
-            <h3 data-i18n="how.2t">Create</h3>
-            <p data-i18n="how.2p">After each workout, we relax and socialize over a creative activity: snow globes, bento cake decorating, bouquet making and much more, picked from what most of you love.</p>
-          </article>
-          <article class="how-card reveal">
-            <img class="how-photo" src="images/how-connect.jpg" alt="" width="900" height="620" loading="lazy">
-            <span class="how-num">03</span><i data-icon="heart" class="how-icon"></i>
-            <h3 data-i18n="how.3t">Connect</h3>
-            <p data-i18n="how.3p">A room full of new friends, good conversations and that post-workout glow. This is the part everyone stays for.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- PROMISE -->
     <section class="promise">
       <div class="wrap promise-grid">
@@ -117,26 +88,7 @@
         <div class="promise-item reveal"><i data-icon="gift"></i><h3 data-i18n="promise.3t">Everything included</h3><p data-i18n="promise.3p">Materials, snacks, drinks and a goodie bag. Just bring yourself.</p></div>
         <div class="promise-item reveal"><i data-icon="heart"></i><h3 data-i18n="promise.4t">All levels welcome</h3><p data-i18n="promise.4p">First time trying something new? Perfect. Every workout can be adapted to your level and your body.</p></div>
       </div>
-      <a class="scroll-more" href="#events" data-i18n-aria="more" aria-label="See more"><i data-icon="chevD"></i></a>
-    </section>
-
-    <!-- EVENTS -->
-    <section id="events" class="events">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="events.eyebrow">Our gatherings</p>
-          <h2 data-i18n="events.title">Upcoming & past events</h2>
-          <p class="section-sub" data-i18n="events.sub">Spots are limited at every venue. Reserve ahead to secure yours.</p>
-        </div>
-        <div class="events-toolbar">
-          <div class="tabs" role="tablist" aria-label="Events view">
-            <button role="tab" type="button" data-view="all" aria-selected="true" data-i18n="tab.all">All</button>
-            <button role="tab" type="button" data-view="upcoming" aria-selected="false" data-i18n="tab.upcoming">Upcoming</button>
-            <button role="tab" type="button" data-view="past" aria-selected="false" data-i18n="tab.past">Past</button>
-          </div>
-        </div>
-        <div id="eventsView" class="events-view"></div>
-      </div>
+      <a class="scroll-more" href="#ideas" data-i18n-aria="more" aria-label="See more"><i data-icon="chevD"></i></a>
     </section>
 
     <!-- IDEA BOX -->
@@ -177,7 +129,7 @@
           <input type="hidden" name="form-name" value="contact">
           <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <label><span data-i18n="form.name">Name</span><input name="name" required autocomplete="name"></label>
-          <label><span data-i18n="form.email">Email</span><input type="email" name="email" required autocomplete="email"></label>
+          <label><span data-i18n="form.email">Email</span><input type="email" name="email" required autocomplete="email" inputmode="email"></label>
           <label><span data-i18n="form.type">I'm interested in…</span>
             <select name="type" id="formType">
               <option value="updates" data-i18n="form.t1">Getting first dibs on events</option>
@@ -193,6 +145,7 @@
         </form>
       </div>
     </section>
+
     <!-- FAQ -->
     <section id="faq" class="faq">
       <div class="wrap faq-inner">
@@ -227,7 +180,7 @@
 
   <dialog id="promo" class="promo" aria-labelledby="promoTitle">
     <button class="modal-close promo-close" type="button" data-promo-close data-i18n-aria="m.close" aria-label="Close"><i data-icon="close"></i></button>
-    <div class="next-card" id="nextEvent" aria-live="polite"></div>
+    <div class="next-card" id="nextEvent" tabindex="-1" autofocus aria-live="polite"></div>
   </dialog>
   <dialog id="eventModal" class="modal" aria-labelledby="modalTitle"></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
