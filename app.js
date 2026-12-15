@@ -95,7 +95,7 @@
       "form.fail": "That didn't go through. Please DM us on Instagram instead.",
       "mail.contact": "Message from the website", "mail.idea": "Idea for a future gathering",
       "mail.name": "Name", "mail.email": "Email", "mail.type": "Interested in", "mail.msg": "Message", "mail.consent": "OK to email me event dates", "mail.yes": "Yes", "mail.no": "No",
-      "footer.tag": "Make ordinary days feel extraordinary.", "footer.rights": "All rights reserved."
+      "footer.tag": "Make ordinary days feel extraordinary.", "footer.rights": "All rights reserved.", "footer.powered": "Powered by Mobicom technology"
     },
     fr: {
       "nav.skip": "Aller au contenu", "nav.events": "Événements", "nav.how": "Qui on est",
@@ -178,7 +178,7 @@
       "form.fail": "L'envoi n'a pas fonctionné. Écris-nous plutôt sur Instagram.",
       "mail.contact": "Message du site Web", "mail.idea": "Idée pour une prochaine rencontre",
       "mail.name": "Nom", "mail.email": "Courriel", "mail.type": "Intéressée par", "mail.msg": "Message", "mail.consent": "J'accepte de recevoir les dates par courriel", "mail.yes": "Oui", "mail.no": "Non",
-      "footer.tag": "Rends tes journées ordinaires extraordinaires.", "footer.rights": "Tous droits réservés."
+      "footer.tag": "Rends tes journées ordinaires extraordinaires.", "footer.rights": "Tous droits réservés.", "footer.powered": "Propulsé par la technologie Mobicom"
     }
   };
 
