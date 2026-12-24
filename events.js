@@ -19,42 +19,88 @@ window.SITE = {
 
 window.EVENTS = [
   /* ------------------------------------------------------------------------
-     THE REAL FIRST EVENT. Fill in date, time, venue, price, spots and the
-     Stripe Payment Link (bookingUrl) as soon as they're confirmed.
+     PILATES, VISION BOARDS & COCOA · Saturday 2 January 2027
+     Still to fill in: the Stripe Payment Link (bookingUrl), and the number of
+     spots (capacity / spotsLeft) if you want the "spots left" bar.
      ------------------------------------------------------------------------ */
   {
-    id: "first-gathering-pilates-snow-globes",
-    image: "images/event-first-gathering.jpg",         // cover photo: a landscape picture in the images folder ("" = no photo)
+    id: "pilates-vision-boards-cocoa",
+    image: "images/event-vision-board.jpg", // cover photo: a landscape picture in the images folder ("" = no photo)
     sample: false,
-    date: null,            // e.g. "2026-12-13"  (null = shows "Date revealed soon")
-    start: "",             // e.g. "10:00"
-    end: "",               // e.g. "13:00"
+    date: "2027-01-02",
+    start: "11:00",
+    end: "14:00",
     theme: "rose",         // card colour: blush | rose | berry | cream | lilac
-    short: { en: "Pilates & Snow Globes", fr: "Pilates et boules à neige" },
-    title: { en: "The First Gathering: Pilates & Snow Globes", fr: "La première rencontre : Pilates et boules à neige" },
-    tagline: { en: "Your new side quest starts here.", fr: "Ta nouvelle quête secondaire commence ici." },
+    presents: true,        // shows "Bloom N Elevate presents" above the title
+    short: { en: "Pilates & Vision Boards", fr: "Pilates et tableaux de vision" },
+    title: { en: "Pilates, Vision Boards & Cocoa", fr: "Pilates, tableaux de vision et chocolat chaud" },
+    tagline: { en: "Welcome 2027 with intention.", fr: "Accueille 2027 avec intention." },
     movement: { en: "Pilates", fr: "Pilates" },
-    creative: { en: "Snow globe making", fr: "Création de boules à neige" },
+    creative: { en: "Your 2027 vision board", fr: "Ton tableau de vision 2027" },
     description: {
-      en: "Our very first Bloom N Elevate gathering. We open with a Pilates class led by a professional instructor, then slow down with hot chocolate and make our own snow globes to take home. Come alone or bring a friend. Either way, you'll leave happy, with new people in your corner.",
-      fr: "Notre toute première rencontre Bloom N Elevate. On commence par un cours de Pilates animé par une personne instructrice professionnelle, puis on ralentit avec un chocolat chaud pour créer nos propres boules à neige à rapporter. Viens seule ou avec une amie : tu repartiras heureuse, avec de nouvelles personnes dans ton entourage."
+      en: "A little winter gathering to move, connect, create and welcome 2027 with intention.",
+      fr: "Une petite rencontre d'hiver pour bouger, connecter, créer et accueillir 2027 avec intention."
     },
+    // "Title — details": the part before " — " shows in bold (and alone in the pop-up)
     included: {
-      en: ["Pilates class with a professional instructor", "Snow globe making, all materials included", "Hot chocolate stand", "Snacks", "A goodie bag to take home", "Meet new people and join the family"],
-      fr: ["Cours de Pilates avec une personne instructrice professionnelle", "Création de boules à neige, tout le matériel inclus", "Bar à chocolat chaud", "Collations", "Un sac-cadeau à rapporter", "De nouvelles rencontres et une nouvelle famille"]
+      en: [
+        "Pilates session — An instructor-led Pilates class to move your body, feel good and start the day with positive energy.",
+        "Your 2027 vision board — A creative session to visualize your goals, dreams and intentions for the year ahead. We'll provide magazines, printed pictures, supplies and everything you need to create your own board.",
+        "Winter snack & hot chocolate station — Winter-inspired treats, snacks and cozy hot chocolate!",
+        "A little reminder wall — A wall filled with motivational quotes, positive reminders and little messages to take with you into the new year.",
+        "Photo booth corner — A photo wall to take pictures and keep the memories of the day."
+      ],
+      fr: [
+        "Séance de Pilates — Un cours de Pilates guidé par une personne instructrice pour bouger, te sentir bien et commencer la journée avec une énergie positive.",
+        "Ton tableau de vision 2027 — Un atelier créatif pour visualiser tes objectifs, tes rêves et tes intentions pour l'année qui s'en vient. On fournit les magazines, les images imprimées, le matériel et tout ce qu'il faut pour créer ton propre tableau.",
+        "Collations d'hiver et bar à chocolat chaud — Des gâteries d'hiver, des collations et un bon chocolat chaud réconfortant !",
+        "Un petit mur de rappels — Un mur rempli de citations motivantes, de rappels positifs et de petits mots à apporter avec toi dans la nouvelle année.",
+        "Coin photobooth — Un mur photo pour prendre des photos et garder des souvenirs de la journée."
+      ]
     },
-    venue: { name: "", area: "Montréal", address: "", mapUrl: "" }, // empty name = "Venue revealed soon"
+    // optional box in the event details, with a button (here: the vision board form)
+    note: {
+      title: { en: "A little note about your vision board ♡", fr: "Une petite note sur ton tableau de vision ♡" },
+      text: {
+        en: [
+          "We want your vision board to feel personal to YOU! We'll have a variety of pre-printed pictures, magazines and materials ready for everyone. However, if you already have specific goals, themes or ideas you'd like included, you can fill out our vision board preference form before the event.",
+          "You can share your goals, things you'd like to focus on in 2027, or even upload inspiration pictures and aesthetics you'd love to see on your board.",
+          "This is completely optional! We'll have plenty of inspiration and materials prepared, so absolutely no pressure."
+        ],
+        fr: [
+          "On veut que ton tableau de vision te ressemble ! On aura une variété d'images imprimées, de magazines et de matériel prêts pour tout le monde. Mais si tu as déjà des objectifs, des thèmes ou des idées précises que tu aimerais y voir, tu peux remplir notre formulaire de préférences avant l'événement.",
+          "Tu peux nous partager tes objectifs, ce sur quoi tu veux te concentrer en 2027, ou même ajouter des images d'inspiration et des styles que tu aimerais voir sur ton tableau.",
+          "C'est complètement facultatif ! On aura plein d'inspiration et de matériel, alors aucune pression."
+        ]
+      },
+      button: { en: "Fill out the vision board form", fr: "Remplir le formulaire du tableau de vision" },
+      url: "vision-board.html"
+    },
+    venue: { name: "Studio Caravane", area: "", address: "", mapUrl: "" }, // add the street address and a Google Maps link if you want them shown
     instructor: { name: "", bio: { en: "", fr: "" } },
-    price: null,           // e.g. 45  (in dollars; null = "Price TBA")
+    // Ticket prices in stages. priceStage says which one is on sale now:
+    // 0 = early bird, 1 = second stage, 2 = final. When you move to the next
+    // stage, change priceStage and paste that price's Stripe link in bookingUrl.
+    priceTiers: [
+      { label: { en: "Early bird", fr: "Lève-tôt" }, price: 55 },
+      { label: { en: "Second stage", fr: "Deuxième phase" }, price: 60 },
+      { label: { en: "Final", fr: "Prix final" }, price: 65 }
+    ],
+    priceStage: 0,
     currency: "CAD",
     capacity: null,        // e.g. 20
     spotsLeft: null,       // update this as spots sell (0 = sold out)
     soldOut: false,
-    bookingUrl: "",        // paste the event's Stripe Payment Link here to open bookings
-    gallery: [],           // after the event: ["photos/first-1.jpg", "photos/first-2.jpg", ...]
+    bookingUrl: "",        // paste the Stripe Payment Link for the current price here to open bookings
+    gallery: [],           // after the event: ["photos/jan-1.jpg", "photos/jan-2.jpg", ...]
     recap: null            // after the event: { en: "...", fr: "..." }
   }
 
   /* Next event: copy the whole { ... } block above, paste it here (put a comma
-     between blocks), give it a new id, and change the details. */
+     between blocks), give it a new id, and change the details.
+     Without price stages, use one price instead:  price: 45,  (and delete
+     priceTiers and priceStage).
+
+     Saved for later (not shown on the site): the earlier "Pilates & Snow
+     Globes" idea. Its cover photo is images/event-first-gathering.jpg. */
 ];

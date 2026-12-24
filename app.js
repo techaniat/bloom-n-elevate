@@ -18,6 +18,28 @@
       "nav.skip": "Skip to content", "nav.events": "Events", "nav.how": "Who we are",
       "nav.faq": "FAQ", "nav.ideas": "Ideas", "nav.contact": "Contact", "nav.book": "Book a spot",
       "title.home": "Bloom N Elevate · Wellness & creative club in Montréal", "title.about": "Who we are · Bloom N Elevate", "title.events": "Events · Bloom N Elevate",
+      "title.vision": "Your 2027 vision board · Bloom N Elevate",
+      "presents": "Bloom N Elevate presents", "m.tickets": "Tickets",
+      "tier.now": "Now", "tier.ended": "Ended", "tier.later": "Later", "price.then": "then {p}",
+      "vb.eyebrow": "Bloom N Elevate · Vision board preferences", "vb.title": "Your 2027 Vision ♡",
+      "vb.lead": "We'd love to make your vision board feel personal to you!",
+      "vb.sub": "For our Pilates, Vision Boards & Cocoa gathering. This form is completely optional: we'll have plenty of inspiration and materials prepared, so absolutely no pressure.",
+      "vb.name": "Your name", "vb.email": "Email (the one you booked with)",
+      "vb.q1": "What are some things you'd like to focus on in 2027?", "vb.q1h": "Select as many as you'd like.",
+      "vb.focus": ["Personal growth & self-love", "Fitness & wellness", "School & academics", "Career & finances", "Faith & spirituality", "Travel & experiences", "Friendships & relationships", "Confidence & mindset", "Lifestyle & new hobbies"],
+      "vb.other": "Other", "vb.otherPh": "Tell us what",
+      "vb.q2": "Are there any specific goals, dreams or intentions you'd like represented on your board?",
+      "vb.q2ph": "For example: become more consistent at the gym, travel somewhere new, improve my grades…",
+      "vb.q3": "What aesthetic would you like your vision board to have?", "vb.q3h": "Pick one or more.",
+      "vb.looks": ["Neutral & minimal", "Feminine & soft", "Colourful & creative", "Luxury & lifestyle"],
+      "vb.q4": "Would you like to add inspiration pictures?", "vb.q4h": "Optional · up to 5 pictures, like Pinterest screenshots or photos from your camera roll.",
+      "vb.add": "Add pictures", "vb.remove": "Remove this picture", "vb.max": "You can add up to 5 pictures.",
+      "vb.q5": "Anything else you'd like us to know?", "vb.q5ph": "Anything else you'd like included…",
+      "vb.send": "Send my preferences", "vb.sending": "Sending…",
+      "vb.big": "These pictures are too big to send together. Please remove one or two.",
+      "vb.private": "Your answers and pictures are emailed to the Bloom N Elevate team and only used to prepare your board.",
+      "vb.thanks": "Thank you! ♡", "vb.thanksp": "We got your preferences. We can't wait to see your board come to life. See you at the gathering!",
+      "vb.back": "Back to the events",
       "hero.eyebrow": "Movement · Wellness · Creativity · Montréal",
       "hero.title1": "More than a", "hero.title2": "wellness club.", "hero.script": "Move. Connect. Elevate.",
       "hero.cta1": "See upcoming events", "hero.cta2": "Who we are",
@@ -101,6 +123,28 @@
       "nav.skip": "Aller au contenu", "nav.events": "Événements", "nav.how": "Qui on est",
       "nav.faq": "FAQ", "nav.ideas": "Idées", "nav.contact": "Contact", "nav.book": "Réserver",
       "title.home": "Bloom N Elevate · Club bien-être et créatif à Montréal", "title.about": "Qui on est · Bloom N Elevate", "title.events": "Événements · Bloom N Elevate",
+      "title.vision": "Ton tableau de vision 2027 · Bloom N Elevate",
+      "presents": "Bloom N Elevate présente", "m.tickets": "Billets",
+      "tier.now": "En ce moment", "tier.ended": "Terminé", "tier.later": "Ensuite", "price.then": "ensuite {p}",
+      "vb.eyebrow": "Bloom N Elevate · Préférences pour ton tableau de vision", "vb.title": "Ta vision 2027 ♡",
+      "vb.lead": "On aimerait que ton tableau de vision te ressemble !",
+      "vb.sub": "Pour notre rencontre Pilates, tableaux de vision et chocolat chaud. Ce formulaire est complètement facultatif : on aura plein d'inspiration et de matériel, alors aucune pression.",
+      "vb.name": "Ton nom", "vb.email": "Courriel (celui utilisé pour réserver)",
+      "vb.q1": "Sur quoi aimerais-tu te concentrer en 2027 ?", "vb.q1h": "Choisis-en autant que tu veux.",
+      "vb.focus": ["Croissance personnelle et amour de soi", "Forme physique et bien-être", "École et études", "Carrière et finances", "Foi et spiritualité", "Voyages et expériences", "Amitiés et relations", "Confiance et état d'esprit", "Style de vie et nouveaux passe-temps"],
+      "vb.other": "Autre", "vb.otherPh": "Précise",
+      "vb.q2": "Y a-t-il des objectifs, des rêves ou des intentions précises que tu aimerais voir sur ton tableau ?",
+      "vb.q2ph": "Par exemple : être plus constante au gym, voyager dans un nouvel endroit, améliorer mes notes…",
+      "vb.q3": "Quel style aimerais-tu pour ton tableau de vision ?", "vb.q3h": "Choisis-en un ou plusieurs.",
+      "vb.looks": ["Neutre et minimaliste", "Féminin et doux", "Coloré et créatif", "Luxe et style de vie"],
+      "vb.q4": "Veux-tu ajouter des images d'inspiration ?", "vb.q4h": "Facultatif · jusqu'à 5 images, comme des captures d'écran Pinterest ou des photos de ta galerie.",
+      "vb.add": "Ajouter des images", "vb.remove": "Retirer cette image", "vb.max": "Tu peux ajouter jusqu'à 5 images.",
+      "vb.q5": "Autre chose que tu aimerais nous dire ?", "vb.q5ph": "Autre chose que tu aimerais voir sur ton tableau…",
+      "vb.send": "Envoyer mes préférences", "vb.sending": "Envoi en cours…",
+      "vb.big": "Ces images sont trop lourdes pour être envoyées ensemble. Retire-en une ou deux.",
+      "vb.private": "Tes réponses et tes images sont envoyées par courriel à l'équipe Bloom N Elevate, seulement pour préparer ton tableau.",
+      "vb.thanks": "Merci ! ♡", "vb.thanksp": "On a bien reçu tes préférences. On a hâte de voir ton tableau prendre vie. À très bientôt à la rencontre !",
+      "vb.back": "Retour aux événements",
       "hero.eyebrow": "Mouvement · Bien-être · Créativité · Montréal",
       "hero.title1": "Plus qu'un", "hero.title2": "club bien-être.", "hero.script": "Bouger. Connecter. S'élever.",
       "hero.cta1": "Voir les événements", "hero.cta2": "Qui on est",
@@ -251,10 +295,32 @@
     const f = (s) => { const [h, m] = s.split(":").map(Number); return fmt({ hour: "numeric", minute: "2-digit" }, new Date(2000, 0, 1, h, m)); };
     return e.end ? `${f(e.start)} – ${f(e.end)}` : f(e.start);
   }
+  // price stages (early bird, second stage, final): priceTiers + priceStage in events.js
+  const tiers = (e) => (Array.isArray(e.priceTiers) && e.priceTiers.length ? e.priceTiers : null);
+  const stage = (e) => Math.min(Math.max(Number(e.priceStage) || 0, 0), tiers(e).length - 1);
+  const tierNow = (e) => (tiers(e) ? tiers(e)[stage(e)] : null);
+  const money = (n, e) => new Intl.NumberFormat(locale(), { style: "currency", currency: e.currency || "CAD", minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }).format(n);
   function fmtPrice(e) {
-    if (e.price == null) return t("price.tba");
-    return new Intl.NumberFormat(locale(), { style: "currency", currency: e.currency || "CAD", minimumFractionDigits: e.price % 1 ? 2 : 0, maximumFractionDigits: 2 }).format(e.price);
+    const price = tierNow(e) ? tierNow(e).price : e.price;
+    if (price == null) return t("price.tba");
+    return money(price, e);
   }
+  // "Early bird · $55 (then $60 · $65)"
+  function priceSummary(e) {
+    const now = tierNow(e);
+    if (!now) return fmtPrice(e);
+    const later = tiers(e).slice(stage(e) + 1).map((x) => money(x.price, e)).join(" · ");
+    return `${L(now.label)} · ${fmtPrice(e)}${later ? ` (${t("price.then").replace("{p}", later)})` : ""}`;
+  }
+  function tiersHtml(e) {
+    if (!tiers(e)) return "";
+    const st = stage(e);
+    return `<h4>${esc(t("m.tickets"))}</h4><ul class="tiers">${tiers(e).map((x, i) =>
+      `<li class="${i < st ? "is-ended" : i === st ? "is-now" : "is-later"}"><span class="tier-name">${esc(L(x.label))}</span><span class="tier-price">${esc(money(x.price, e))}</span><span class="tier-state">${esc(t(i < st ? "tier.ended" : i === st ? "tier.now" : "tier.later"))}</span></li>`).join("")}</ul>`;
+  }
+  // included items written "Title — details": the title shows in bold
+  const inclParts = (s) => { const i = String(s).indexOf(" — "); return i < 0 ? [String(s), ""] : [s.slice(0, i), s.slice(i + 3)]; };
+  const inclHtml = (s) => { const [a, b] = inclParts(s); return b ? `<strong>${esc(a)}</strong> ${esc(b)}` : esc(a); };
   function upcomingList() {
     return ALL.filter((e) => !isPast(e)).sort((a, b) => {
       const da = when(a), db = when(b);
@@ -332,8 +398,9 @@
       <p class="nc-tagline script">${esc(L(e.tagline))}</p>
       <p class="nc-date">${icon("cal")}<span>${esc(fmtDate(e))}${e.start ? " · " + esc(fmtTime(e)) : ""}</span></p>
       <p class="nc-date">${icon("pin")}<span>${esc(venueLine(e))}</span></p>
+      ${tiers(e) ? `<p class="nc-date">${icon("ticket")}<span>${esc(priceSummary(e))}</span></p>` : ""}
       ${e.date ? `<div class="countdown" id="countdown"></div>` : `<p class="nc-soon">${esc(t("next.tba"))}</p>`}
-      <ul class="nc-incl">${L(e.included).slice(0, 6).map((i) => `<li>${icon("check")}<span>${esc(i)}</span></li>`).join("")}</ul>
+      <ul class="nc-incl">${L(e.included).slice(0, 6).map((i) => `<li>${icon("check")}<span>${esc(inclParts(i)[0])}</span></li>`).join("")}</ul>
       <button class="btn btn-block" type="button" data-open="${esc(e.id)}">${esc(cta)}</button>`;
     if (e.date) {
       const tick = () => {
@@ -368,6 +435,7 @@
     return `<article class="event-card theme-${esc(e.theme || "blush")}${past ? " is-past" : ""}">
       ${e.image ? `<img class="ec-cover" src="${esc(e.image)}" alt="" width="1200" height="720" loading="lazy">` : ""}
       <div class="ec-top">${dateBadge(e)}<div class="ec-tags">${tagsHtml(e)}</div></div>
+      ${e.presents ? `<p class="presents">${esc(t("presents"))}</p>` : ""}
       <h3 class="ec-title"><button type="button" class="ec-link" data-open="${esc(e.id)}">${esc(L(e.title))}</button></h3>
       <p class="ec-tagline">${esc(L(e.tagline))}</p>
       <ul class="ec-meta">
@@ -379,7 +447,7 @@
       ${past ? (e.recap ? `<p class="ec-recap">“${esc(L(e.recap))}”</p>` : "") + thumbs
         : `<div class="spots">${pct != null ? `<div class="spots-bar"><span style="width:${pct}%"></span></div>` : ""}<span class="spots-label spots-${a.key}">${esc(a.label)}</span></div>`}
       <div class="ec-foot">
-        ${past ? `<span class="ec-price muted">${esc(fmt({ month: "long", year: "numeric" }, when(e)))}</span>` : `<span class="ec-price">${esc(fmtPrice(e))}</span>`}
+        ${past ? `<span class="ec-price muted">${esc(fmt({ month: "long", year: "numeric" }, when(e)))}</span>` : `<span class="ec-price">${esc(fmtPrice(e))}${tierNow(e) ? `<small>${esc(L(tierNow(e).label))}</small>` : ""}</span>`}
         <button class="btn btn-sm${past || a.key === "soon" ? " btn-ghost" : ""}" type="button" data-open="${esc(e.id)}">${esc(btn)}</button>
       </div>
     </article>`;
@@ -463,6 +531,12 @@
     </div>`;
   }
 
+  // optional box in the event details (e.g. the vision board form)
+  function noteHtml(n) {
+    const paras = [].concat(L(n.text) || []).map((x) => `<p>${esc(x)}</p>`).join("");
+    return `<div class="ev-note"><p class="ev-note-title">${esc(L(n.title))}</p>${paras}${n.url ? `<a class="btn btn-ghost" href="${esc(n.url)}">${icon("sparkle")}${esc(L(n.button))}</a>` : ""}</div>`;
+  }
+
   function openEvent(id) {
     const e = ALL.find((x) => x.id === id);
     if (!e) return;
@@ -480,6 +554,7 @@
         ${e.image ? `<img class="modal-cover" src="${esc(e.image)}" alt="" width="1200" height="720">` : ""}
         <header class="modal-hero">
           <div class="ec-tags">${tagsHtml(e)}</div>
+          ${e.presents ? `<p class="presents">${esc(t("presents"))}</p>` : ""}
           <h3 id="modalTitle">${esc(L(e.title))}</h3>
           <p class="script">${esc(L(e.tagline))}</p>
         </header>
@@ -488,12 +563,14 @@
             <li>${icon("cal")}<div><small>${esc(t("m.when"))}</small><strong>${esc(fmtDate(e))}</strong>${e.start ? `<span>${esc(fmtTime(e))}</span>` : ""}</div></li>
             <li>${icon("pin")}<div><small>${esc(t("m.where"))}</small><strong>${esc(venueLine(e))}</strong><span>${esc(addr)}${map}</span></div></li>
             <li>${icon("user")}<div><small>${esc(t("m.who"))}</small><strong>${esc(instr)}</strong><span>${esc(instrNote)}</span></div></li>
-            <li>${icon("ticket")}<div><small>${esc(t("m.price"))}</small><strong>${esc(fmtPrice(e))}</strong><span class="spots-${a.key}">${esc(a.label)}</span></div></li>
+            <li>${icon("ticket")}<div><small>${esc(t("m.price"))}</small><strong>${esc(fmtPrice(e))}${tierNow(e) ? ` · ${esc(L(tierNow(e).label))}` : ""}</strong><span class="spots-${a.key}">${esc(a.label)}</span></div></li>
           </ul>
           ${past && e.recap ? `<h4>${esc(t("m.recap"))}</h4><p class="desc">${esc(L(e.recap))}</p>` : ""}
           <p class="desc">${esc(L(e.description))}</p>
           <h4>${esc(t("m.included"))}</h4>
-          <ul class="included">${L(e.included).map((i) => `<li>${icon("check")}<span>${esc(i)}</span></li>`).join("")}</ul>
+          <ul class="included${L(e.included).some((i) => inclParts(i)[1]) ? " included-long" : ""}">${L(e.included).map((i) => `<li>${icon("check")}<span>${inclHtml(i)}</span></li>`).join("")}</ul>
+          ${e.note && !past ? noteHtml(e.note) : ""}
+          ${past ? "" : tiersHtml(e)}
           ${past ? gallery : bookingBlock(e)}
           <div class="modal-links">
             ${e.date && !past ? `<button type="button" class="link-btn" data-ics="${esc(e.id)}">${icon("cal")}${esc(t("m.addcal"))}</button>` : ""}
@@ -681,11 +758,124 @@
     $$(".reveal").forEach((el) => el.classList.add("in"));
   }
 
+  /* ------------------------------------------------- vision board form */
+  // vision-board.html: the answers and pictures are sent by FormSubmit to the club's email.
+  // Ticked boxes are joined into one line, and pictures are made smaller before sending
+  // (FormSubmit takes at most 10 MB per message).
+  const VB_MAX = 5, VB_LIMIT = 9.5e6;
+  let vbFiles = [];
+  const vbForm = () => $("#vbForm");
+  const canSwapFiles = (() => { try { new DataTransfer(); return true; } catch { return false; } })();
+
+  function renderVision() {
+    const form = vbForm();
+    if (!form) return;
+    const box = (group, i, label) => `<label class="vb-check"><input type="checkbox" data-group="${group}" value="${i}"><span class="vb-box" aria-hidden="true">${icon("check")}</span><span>${esc(label)}</span></label>`;
+    const focus = $("#vbFocus"), looks = $("#vbLooks");
+    const keep = $$("input[type=checkbox][data-group]", form).filter((c) => c.checked).map((c) => c.dataset.group + c.value);
+    focus.innerHTML = t("vb.focus").map((x, i) => box("focus", i, x)).join("") + box("focus", "other", t("vb.other"));
+    looks.innerHTML = t("vb.looks").map((x, i) =>
+      `<label class="vb-look vb-look-${i}"><input type="checkbox" data-group="look" value="${i}"><span class="vb-mood" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="vb-look-name"><span class="vb-box" aria-hidden="true">${icon("check")}</span>${esc(x)}</span></label>`).join("");
+    $$("input[type=checkbox][data-group]", form).forEach((c) => { c.checked = keep.includes(c.dataset.group + c.value); });
+    $("#vbOther").hidden = !keep.includes("focusother");
+    renderThumbs();
+    if (new URLSearchParams(location.search).get("sent")) { form.hidden = true; $("#vbThanks").hidden = false; }
+  }
+
+  function renderThumbs() {
+    const list = canSwapFiles ? vbFiles : Array.from($("#vbFiles").files || []);
+    $$("#vbThumbs img").forEach((im) => URL.revokeObjectURL(im.src));
+    $("#vbThumbs").innerHTML = list.map((f, i) => `<li><img src="${URL.createObjectURL(f)}" alt="">${canSwapFiles
+      ? `<button type="button" class="vb-thumb-x" data-vb-remove="${i}" aria-label="${esc(t("vb.remove"))}">${icon("close")}</button>` : ""}</li>`).join("");
+    $("#vbAdd").hidden = canSwapFiles && vbFiles.length >= VB_MAX;
+  }
+
+  // smaller JPEG (longest side 1600 px); if anything goes wrong, the original picture is sent
+  async function shrink(file) {
+    if (!/^image\/(jpeg|png|webp|heic|heif)$/i.test(file.type)) return file;
+    let url;
+    try {
+      url = URL.createObjectURL(file);
+      const img = await new Promise((ok, fail) => { const i = new Image(); i.onload = () => ok(i); i.onerror = fail; i.src = url; });
+      const scale = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight));
+      const c = document.createElement("canvas");
+      c.width = Math.round(img.naturalWidth * scale); c.height = Math.round(img.naturalHeight * scale);
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height);
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+      const blob = await new Promise((ok) => c.toBlob(ok, "image/jpeg", 0.82));
+      if (!blob || blob.size >= file.size) return file;
+      return new File([blob], file.name.replace(/\.[^.]+$/, "") + ".jpg", { type: "image/jpeg" });
+    } catch { return file; } finally { if (url) URL.revokeObjectURL(url); }
+  }
+
+  if (vbForm()) {
+    const form = vbForm(), input = $("#vbFiles");
+    if (!canSwapFiles) { input.name = "Inspiration"; } // very old browsers: send the pictures as picked
+    $("#vbAdd").addEventListener("click", () => input.click());
+    input.addEventListener("change", () => {
+      if (canSwapFiles) {
+        const picked = Array.from(input.files || []).filter((f) => /^image\//.test(f.type) || /\.(heic|heif)$/i.test(f.name));
+        if (vbFiles.length + picked.length > VB_MAX) toast(t("vb.max"));
+        vbFiles = vbFiles.concat(picked).slice(0, VB_MAX);
+        input.value = "";
+      }
+      renderThumbs();
+    });
+    form.addEventListener("click", (ev) => {
+      const x = ev.target.closest("[data-vb-remove]");
+      if (x) { vbFiles.splice(Number(x.dataset.vbRemove), 1); renderThumbs(); }
+    });
+    form.addEventListener("change", (ev) => {
+      if (ev.target.dataset.group === "focus" && ev.target.value === "other") {
+        $("#vbOther").hidden = !ev.target.checked;
+        if (ev.target.checked) $("#vbOther").focus();
+      }
+    });
+    form.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const btn = $("#vbSend");
+      if (btn.disabled) return;
+      const picked = (g, list) => $$(`input[data-group=${g}]`, form).filter((c) => c.checked && c.value !== "other").map((c) => list[Number(c.value)]);
+      // the email always lists the answers in English, whatever language the form was filled in
+      const focus = picked("focus", I18N.en["vb.focus"]);
+      if ($("#vbFocus input[value=other]").checked) focus.push("Other");
+      $("#vbFocusOut").value = focus.join(", ");
+      $("#vbLookOut").value = picked("look", I18N.en["vb.looks"]).join(", ");
+      $("#vbLang").value = lang === "fr" ? "Français" : "English";
+      form.elements._subject.value = `Vision board preferences · ${form.elements.Name.value.trim()}`;
+      form.elements._next.value = location.origin + location.pathname + "?sent=1";
+      btn.disabled = true;
+      btn.textContent = t("vb.sending");
+      try {
+        $("#vbSlots").innerHTML = "";
+        if (canSwapFiles && vbFiles.length) {
+          const small = await Promise.all(vbFiles.map(shrink));
+          if (small.reduce((n, f) => n + f.size, 0) > VB_LIMIT) throw new Error("big");
+          small.forEach((f, i) => {
+            const slot = document.createElement("input");
+            slot.type = "file"; slot.name = `Inspiration ${i + 1}`; slot.hidden = true;
+            const dt = new DataTransfer(); dt.items.add(f); slot.files = dt.files;
+            $("#vbSlots").appendChild(slot);
+          });
+        }
+        HTMLFormElement.prototype.submit.call(form);
+      } catch (err) {
+        btn.disabled = false;
+        btn.textContent = t("vb.send");
+        toast(err && err.message === "big" ? t("vb.big") : t("form.fail"));
+      }
+    });
+    // coming back with the browser's back button: let them send again
+    window.addEventListener("pageshow", () => { const b = $("#vbSend"); if (b) { b.disabled = false; b.textContent = t("vb.send"); } });
+  }
+
   /* ------------------------------------------------------------- start */
   function renderAll() {
     applyText();
     renderNext();
     renderEvents();
+    renderVision();
     hydrateIcons();
   }
 

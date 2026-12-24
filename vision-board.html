@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your 2027 vision board · Bloom N Elevate</title>
+  <meta name="description" content="Tell us your goals, dreams and favourite aesthetic so we can make your 2027 vision board feel personal to you. Optional, for the Pilates, Vision Boards &amp; Cocoa gathering.">
+  <meta property="og:title" content="Bloom N Elevate · Move. Connect. Elevate.">
+  <meta property="og:description" content="Pilates, dance, spin and more, then a creative activity to relax and socialize, at a new Montréal venue every time. Goodie bags and snacks included.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://bloomnelevate.com/vision-board">
+  <meta property="og:url" content="https://bloomnelevate.com/vision-board">
+  <!-- link-preview picture: needs the full web address -->
+  <meta property="og:image" content="https://bloomnelevate.com/images/share-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FFF8F6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Bloom N Elevate">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="vision">
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <!-- The menu is the same on every page (index.html, about.html, events.html): change it in all three. -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./" aria-label="Bloom N Elevate">
+        <i data-icon="bow" class="brand-bow"></i>
+        <span class="brand-name">Bloom N Elevate</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="about.html" data-i18n="nav.how">Who we are</a>
+        <a href="events.html" data-i18n="nav.events">Events</a>
+        <a href="./#ideas" data-i18n="nav.ideas">Ideas</a>
+        <a href="./#contact" data-i18n="nav.contact">Contact</a>
+        <a href="./#faq" data-i18n="nav.faq">FAQ</a>
+        <a class="btn btn-block menu-book" href="events.html" data-i18n="nav.book">Book a spot</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang" id="langToggle" type="button" aria-label="Français">FR</button>
+        <a class="btn btn-sm nav-cta" href="events.html" data-i18n="nav.book">Book a spot</a>
+        <button class="menu" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="vision page-top">
+      <div class="wrap vb-wrap">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="vb.eyebrow">Bloom N Elevate · Vision board preferences</p>
+          <h1 class="page-title" data-i18n="vb.title">Your 2027 Vision ♡</h1>
+          <p class="about-p" data-i18n="vb.lead">We'd love to make your vision board feel personal to you!</p>
+          <p class="section-sub" data-i18n="vb.sub">For our Pilates, Vision Boards &amp; Cocoa gathering. This form is completely optional: we'll have plenty of inspiration and materials prepared, so absolutely no pressure.</p>
+        </div>
+
+        <!-- Answers and pictures are emailed to bloomnelevate@gmail.com by FormSubmit (free).
+             The very first time the form is used, FormSubmit sends an "Activate" email to that
+             address: click it once, and every answer after that arrives by email. -->
+        <form class="vb-form" id="vbForm" action="https://formsubmit.co/bloomnelevate@gmail.com" method="POST" enctype="multipart/form-data">
+          <input type="hidden" name="_subject" value="Vision board preferences">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://bloomnelevate.com/vision-board.html?sent=1">
+          <p class="hp"><label>Leave empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+          <input type="hidden" name="Language" id="vbLang" value="English">
+          <input type="hidden" name="Focus areas" id="vbFocusOut">
+          <input type="hidden" name="Aesthetic" id="vbLookOut">
+
+          <div class="vb-card vb-you">
+            <label class="vb-field"><span><span data-i18n="vb.name">Your name</span> *</span><input name="Name" required autocomplete="name"></label>
+            <label class="vb-field"><span><span data-i18n="vb.email">Email (the one you booked with)</span> *</span><input type="email" name="email" required autocomplete="email" inputmode="email"></label>
+          </div>
+
+          <fieldset class="vb-card">
+            <legend><span class="vb-num">1</span><span data-i18n="vb.q1">What are some things you'd like to focus on in 2027?</span></legend>
+            <p class="vb-hint" data-i18n="vb.q1h">Select as many as you'd like.</p>
+            <div class="vb-checks" id="vbFocus"></div>
+            <input class="vb-input vb-other" id="vbOther" name="Other focus" hidden data-i18n-ph="vb.otherPh" placeholder="Tell us what">
+          </fieldset>
+
+          <fieldset class="vb-card">
+            <legend><span class="vb-num">2</span><span data-i18n="vb.q2">Are there any specific goals, dreams or intentions you'd like represented on your board?</span></legend>
+            <textarea class="vb-input" name="Goals and intentions" rows="4" data-i18n-ph="vb.q2ph" placeholder="For example: become more consistent at the gym, travel somewhere new, improve my grades…"></textarea>
+          </fieldset>
+
+          <fieldset class="vb-card">
+            <legend><span class="vb-num">3</span><span data-i18n="vb.q3">What aesthetic would you like your vision board to have?</span></legend>
+            <p class="vb-hint" data-i18n="vb.q3h">Pick one or more.</p>
+            <div class="vb-looks" id="vbLooks"></div>
+          </fieldset>
+
+          <fieldset class="vb-card">
+            <legend><span class="vb-num">4</span><span data-i18n="vb.q4">Would you like to add inspiration pictures?</span></legend>
+            <p class="vb-hint" data-i18n="vb.q4h">Optional · up to 5 pictures, like Pinterest screenshots or photos from your camera roll.</p>
+            <ul class="vb-thumbs" id="vbThumbs"></ul>
+            <input type="file" id="vbFiles" class="vb-file" accept="image/*" multiple>
+            <button type="button" class="btn btn-ghost vb-add" id="vbAdd"><i data-icon="share"></i><span data-i18n="vb.add">Add pictures</span></button>
+            <div id="vbSlots" hidden></div>
+          </fieldset>
+
+          <fieldset class="vb-card">
+            <legend><span class="vb-num">5</span><span data-i18n="vb.q5">Anything else you'd like us to know?</span></legend>
+            <textarea class="vb-input" name="Anything else" rows="3" data-i18n-ph="vb.q5ph" placeholder="Anything else you'd like included…"></textarea>
+          </fieldset>
+
+          <button class="btn btn-block btn-lg" type="submit" id="vbSend" data-i18n="vb.send">Send my preferences</button>
+          <p class="vb-private" data-i18n="vb.private">Your answers and pictures are emailed to the Bloom N Elevate team and only used to prepare your board.</p>
+        </form>
+
+        <div class="vb-thanks" id="vbThanks" hidden>
+          <i data-icon="bow" class="thanks-bow"></i>
+          <h2 data-i18n="vb.thanks">Thank you! ♡</h2>
+          <p data-i18n="vb.thanksp">We got your preferences. We can't wait to see your board come to life. See you at the gathering!</p>
+          <a class="btn" href="events.html" data-i18n="vb.back">Back to the events</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <i data-icon="bow" class="footer-bow"></i>
+        <p class="footer-name">Bloom N Elevate</p>
+        <p class="footer-tag" data-i18n="footer.tag">Make ordinary days feel extraordinary.</p>
+      </div>
+      <div class="footer-links">
+        <a id="footIg" href="#" target="_blank" rel="noopener"><i data-icon="instagram"></i><span id="footIgHandle">Instagram</span></a>
+        <a id="footTt" href="#" target="_blank" rel="noopener" hidden><i data-icon="tiktok"></i><span>TikTok</span></a>
+        <a id="footMail" href="#"><i data-icon="mail"></i><span id="footMailText">Email</span></a>
+        <span class="footer-city"><i data-icon="pin"></i>Montréal, QC</span>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year">2026</span> Bloom N Elevate. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <span class="script" data-i18n="hero.script">Move. Connect. Elevate.</span>
+    </div>
+    <p class="wrap footer-credit"><a href="https://mobicom.ca" target="_blank" rel="noopener" data-i18n="footer.powered">Powered by Mobicom technology</a></p>
+  </footer>
+
+  <dialog id="eventModal" class="modal" aria-labelledby="modalTitle"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
