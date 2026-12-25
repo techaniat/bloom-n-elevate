@@ -70,7 +70,7 @@
       "m.when": "When", "m.where": "Where", "m.who": "Instructor", "m.price": "Price",
       "m.included": "What's included", "m.recap": "Recap", "m.photos": "Photos", "m.gallery_empty": "Photos coming soon.",
       "m.agree": "I agree to the cancellation policy and participant waiver.", "m.policy": "Read the policy",
-      "m.secure": "Secure checkout by Square · choose how many spots at checkout", "m.paywith": "Pay with",
+      "m.secure": "Secure checkout by Square · choose how many spots at checkout", "m.paywith": "Pay with", "m.alsoEb": "Also on {link}, with Eventbrite's service fee added.",
       "m.reserveFor": "Reserve my spot · {p}",
       "m.soon": "Booking opens soon. Join the list and you'll hear first, before it's announced publicly.",
       "m.soldout": "This one is sold out. Join the waitlist and we'll reach out if a spot opens up.",
@@ -175,7 +175,7 @@
       "m.when": "Quand", "m.where": "Où", "m.who": "Instructeur·rice", "m.price": "Prix",
       "m.included": "Ce qui est inclus", "m.recap": "Récap", "m.photos": "Photos", "m.gallery_empty": "Photos à venir.",
       "m.agree": "J'accepte la politique d'annulation et la décharge de responsabilité.", "m.policy": "Lire la politique",
-      "m.secure": "Paiement sécurisé par Square · choisis le nombre de places au paiement", "m.paywith": "Paie avec",
+      "m.secure": "Paiement sécurisé par Square · choisis le nombre de places au paiement", "m.paywith": "Paie avec", "m.alsoEb": "Aussi sur {link}, avec les frais de service d'Eventbrite en plus.",
       "m.reserveFor": "Réserver ma place · {p}",
       "m.soon": "Les réservations ouvrent bientôt. Inscris-toi à la liste pour l'apprendre en premier, avant l'annonce publique.",
       "m.soldout": "Cet événement est complet. Inscris-toi à la liste d'attente et on te contactera si une place se libère.",
@@ -563,6 +563,7 @@
       <button class="btn btn-block btn-lg" type="button" id="reserveBtn" data-book="${esc(e.id)}" aria-disabled="true">${esc(t("m.reserveFor").replace("{p}", fmtPrice(e)))}</button>
       <div class="paywith"><span class="paywith-label">${esc(t("m.paywith"))}</span><img class="pay-mark" src="assets/pay/apple-pay-mark.svg" alt="Apple Pay" width="50" height="32"><img class="pay-mark" src="assets/pay/google-pay-mark.svg" alt="Google Pay" width="60" height="32"><span class="pay-card"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/></svg>${esc(lang === "fr" ? "Carte" : "Card")}</span></div>
       <p class="book-note">${icon("ticket")}${esc(t("m.secure"))}</p>
+      ${e.eventbriteUrl ? `<p class="book-alt">${esc(t("m.alsoEb")).replace("{link}", `<a href="${esc(e.eventbriteUrl)}" target="_blank" rel="noopener">Eventbrite</a>`)}</p>` : ""}
     </div>`;
   }
 

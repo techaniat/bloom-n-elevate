@@ -91,6 +91,9 @@ window.EVENTS = [
     // false = the site shows "Booking opens soon" instead of the Book button.
     // Set it to true once Square has verified the account (the links don't open before that).
     bookingOpen: true,
+    // Optional second way to buy, shown as a small link under the Book button (Square stays the main one).
+    // Delete this line to hide it.
+    eventbriteUrl: "https://www.eventbrite.ca/e/pilates-vision-boards-cocoa-tickets-2007895530583",
     currency: "CAD",
     capacity: null,        // e.g. 20
     spotsLeft: null,       // update this as spots sell (0 = sold out)
