@@ -83,8 +83,8 @@ window.EVENTS = [
     // 2 = final. To move to the next price, just change priceStage.
     priceTiers: [
       { label: { en: "Early bird", fr: "Lève-tôt" }, price: 34.99, bookingUrl: "https://square.link/u/mAxgmyw5" },
-      { label: { en: "Second stage", fr: "Deuxième phase" }, price: 39.99, bookingUrl: "https://square.link/u/Vap4npTX" },
-      { label: { en: "Final", fr: "Prix final" }, price: 44.99, bookingUrl: "https://square.link/u/MblmDhCA" }
+      { label: { en: "Second stage", fr: "Deuxième phase" }, price: 49.99, bookingUrl: "https://square.link/u/Vap4npTX" },
+      { label: { en: "Final", fr: "Prix final" }, price: 59.99, bookingUrl: "https://square.link/u/MblmDhCA" }
     ],
     priceStage: 0,
     // false = the site shows "Booking opens soon" instead of the Book button.
