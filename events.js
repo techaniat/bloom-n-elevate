@@ -20,8 +20,8 @@ window.SITE = {
 window.EVENTS = [
   /* ------------------------------------------------------------------------
      PILATES, VISION BOARDS & COCOA · Saturday 2 January 2027
-     Still to fill in: the Stripe Payment Link (bookingUrl), and the number of
-     spots (capacity / spotsLeft) if you want the "spots left" bar.
+     Tickets are sold with Square payment links (one per price stage, below).
+     Optional: the number of spots (capacity / spotsLeft) for the "spots left" bar.
      ------------------------------------------------------------------------ */
   {
     id: "pilates-vision-boards-cocoa",
@@ -78,20 +78,23 @@ window.EVENTS = [
     },
     venue: { name: "Studio Caravane", area: "", address: "", mapUrl: "" }, // add the street address and a Google Maps link if you want them shown
     instructor: { name: "", bio: { en: "", fr: "" } },
-    // Ticket prices in stages. priceStage says which one is on sale now:
-    // 0 = early bird, 1 = second stage, 2 = final. When you move to the next
-    // stage, change priceStage and paste that price's Stripe link in bookingUrl.
+    // Ticket prices in stages, each with its own Square payment link.
+    // priceStage says which one is on sale now: 0 = early bird, 1 = second stage,
+    // 2 = final. To move to the next price, just change priceStage.
     priceTiers: [
-      { label: { en: "Early bird", fr: "Lève-tôt" }, price: 55 },
-      { label: { en: "Second stage", fr: "Deuxième phase" }, price: 60 },
-      { label: { en: "Final", fr: "Prix final" }, price: 65 }
+      { label: { en: "Early bird", fr: "Lève-tôt" }, price: 34.99, bookingUrl: "https://square.link/u/mAxgmyw5" },
+      { label: { en: "Second stage", fr: "Deuxième phase" }, price: 39.99, bookingUrl: "https://square.link/u/Vap4npTX" },
+      { label: { en: "Final", fr: "Prix final" }, price: 44.99, bookingUrl: "https://square.link/u/MblmDhCA" }
     ],
     priceStage: 0,
+    // false = the site shows "Booking opens soon" instead of the Book button.
+    // Set it to true once Square has verified the account (the links don't open before that).
+    bookingOpen: false,
     currency: "CAD",
     capacity: null,        // e.g. 20
     spotsLeft: null,       // update this as spots sell (0 = sold out)
     soldOut: false,
-    bookingUrl: "",        // paste the Stripe Payment Link for the current price here to open bookings
+    bookingUrl: "",        // only for an event with a single price: its payment link
     gallery: [],           // after the event: ["photos/jan-1.jpg", "photos/jan-2.jpg", ...]
     recap: null            // after the event: { en: "...", fr: "..." }
   }

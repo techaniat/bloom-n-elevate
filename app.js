@@ -32,8 +32,8 @@
       "vb.q2ph": "For example: become more consistent at the gym, travel somewhere new, improve my grades…",
       "vb.q3": "What aesthetic would you like your vision board to have?", "vb.q3h": "Pick one or more.",
       "vb.looks": ["Neutral & minimal", "Feminine & soft", "Colourful & creative", "Luxury & lifestyle"],
-      "vb.q4": "Would you like to add inspiration pictures?", "vb.q4h": "Optional · up to 5 pictures, like Pinterest screenshots or photos from your camera roll.",
-      "vb.add": "Add pictures", "vb.remove": "Remove this picture", "vb.max": "You can add up to 5 pictures.",
+      "vb.q4": "Would you like to add inspiration pictures?", "vb.q4h": "Optional · add as many as you like (up to 10), like Pinterest screenshots or photos from your camera roll. You can pick several at once.",
+      "vb.add": "Add pictures", "vb.remove": "Remove this picture", "vb.max": "You can add up to 10 pictures.",
       "vb.q5": "Anything else you'd like us to know?", "vb.q5ph": "Anything else you'd like included…",
       "vb.send": "Send my preferences", "vb.sending": "Sending…",
       "vb.big": "These pictures are too big to send together. Please remove one or two.",
@@ -70,7 +70,7 @@
       "m.when": "When", "m.where": "Where", "m.who": "Instructor", "m.price": "Price",
       "m.included": "What's included", "m.recap": "Recap", "m.photos": "Photos", "m.gallery_empty": "Photos coming soon.",
       "m.agree": "I agree to the cancellation policy and participant waiver.", "m.policy": "Read the policy",
-      "m.secure": "Secure checkout by Stripe · Apple Pay and Google Pay · choose how many spots at checkout",
+      "m.secure": "Secure checkout by Square · choose how many spots at checkout", "m.paywith": "Pay in one tap with",
       "m.reserveFor": "Reserve my spot · {p}",
       "m.soon": "Booking opens soon. Join the list and you'll hear first, before it's announced publicly.",
       "m.soldout": "This one is sold out. Join the waitlist and we'll reach out if a spot opens up.",
@@ -137,8 +137,8 @@
       "vb.q2ph": "Par exemple : être plus constante au gym, voyager dans un nouvel endroit, améliorer mes notes…",
       "vb.q3": "Quel style aimerais-tu pour ton tableau de vision ?", "vb.q3h": "Choisis-en un ou plusieurs.",
       "vb.looks": ["Neutre et minimaliste", "Féminin et doux", "Coloré et créatif", "Luxe et style de vie"],
-      "vb.q4": "Veux-tu ajouter des images d'inspiration ?", "vb.q4h": "Facultatif · jusqu'à 5 images, comme des captures d'écran Pinterest ou des photos de ta galerie.",
-      "vb.add": "Ajouter des images", "vb.remove": "Retirer cette image", "vb.max": "Tu peux ajouter jusqu'à 5 images.",
+      "vb.q4": "Veux-tu ajouter des images d'inspiration ?", "vb.q4h": "Facultatif · ajoutes-en autant que tu veux (jusqu'à 10), comme des captures d'écran Pinterest ou des photos de ta galerie. Tu peux en choisir plusieurs à la fois.",
+      "vb.add": "Ajouter des images", "vb.remove": "Retirer cette image", "vb.max": "Tu peux ajouter jusqu'à 10 images.",
       "vb.q5": "Autre chose que tu aimerais nous dire ?", "vb.q5ph": "Autre chose que tu aimerais voir sur ton tableau…",
       "vb.send": "Envoyer mes préférences", "vb.sending": "Envoi en cours…",
       "vb.big": "Ces images sont trop lourdes pour être envoyées ensemble. Retire-en une ou deux.",
@@ -175,7 +175,7 @@
       "m.when": "Quand", "m.where": "Où", "m.who": "Instructeur·rice", "m.price": "Prix",
       "m.included": "Ce qui est inclus", "m.recap": "Récap", "m.photos": "Photos", "m.gallery_empty": "Photos à venir.",
       "m.agree": "J'accepte la politique d'annulation et la décharge de responsabilité.", "m.policy": "Lire la politique",
-      "m.secure": "Paiement sécurisé par Stripe · Apple Pay et Google Pay · choisis le nombre de places au paiement",
+      "m.secure": "Paiement sécurisé par Square · choisis le nombre de places au paiement", "m.paywith": "Paie en un clic avec",
       "m.reserveFor": "Réserver ma place · {p}",
       "m.soon": "Les réservations ouvrent bientôt. Inscris-toi à la liste pour l'apprendre en premier, avant l'annonce publique.",
       "m.soldout": "Cet événement est complet. Inscris-toi à la liste d'attente et on te contactera si une place se libère.",
@@ -332,10 +332,13 @@
   }
   const pastList = () => ALL.filter(isPast).sort((a, b) => when(b) - when(a));
 
+  // the payment link for the price on sale now (bookingOpen: false keeps bookings closed)
+  const bookUrl = (e) => (e.bookingOpen === false ? "" : (tierNow(e) && tierNow(e).bookingUrl) || e.bookingUrl || "");
+
   function availability(e) {
     if (isPast(e)) return { key: "ended", label: t("spots.ended") };
     if (e.soldOut || e.spotsLeft === 0) return { key: "soldout", label: t("spots.soldout") };
-    if (!e.bookingUrl) return { key: "soon", label: t("spots.soon") };
+    if (!bookUrl(e)) return { key: "soon", label: t("spots.soon") };
     if (e.spotsLeft != null && e.spotsLeft <= 5) return { key: "low", label: t("spots.low").replace("{n}", e.spotsLeft) };
     if (e.spotsLeft != null) return { key: "open", label: t("spots.open").replace("{n}", e.spotsLeft) };
     return { key: "open", label: t("spots.booking") };
@@ -527,6 +530,7 @@
       <details class="policy"><summary>${esc(t("m.policy"))}</summary><p>${esc(t("policy.cancel"))}</p><p>${esc(t("policy.waiver"))}</p></details>
       <label class="check"><input type="checkbox" id="agree"><span>${esc(t("m.agree"))}</span></label>
       <button class="btn btn-block btn-lg" type="button" id="reserveBtn" data-book="${esc(e.id)}" aria-disabled="true">${esc(t("m.reserveFor").replace("{p}", fmtPrice(e)))}</button>
+      <div class="paywith"><span class="paywith-label">${esc(t("m.paywith"))}</span><span class="pay-badge pay-apple">Apple Pay</span><span class="pay-badge pay-google">Google Pay</span><span class="pay-badge">${esc(lang === "fr" ? "Carte" : "Card")}</span></div>
       <p class="book-note">${icon("ticket")}${esc(t("m.secure"))}</p>
     </div>`;
   }
@@ -660,8 +664,8 @@
     if (ds.book) {
       const e = ALL.find((x) => x.id === ds.book);
       if (!$("#agree").checked) { toast(t("toast.agree")); $("#agree").focus(); return; }
-      if (e.bookingUrl.startsWith("#demo")) { toast(t("demo.checkout")); return; }
-      window.location.href = e.bookingUrl;
+      if (bookUrl(e).startsWith("#demo")) { toast(t("demo.checkout")); return; }
+      window.location.href = bookUrl(e);
     }
   });
 
@@ -762,7 +766,7 @@
   // vision-board.html: the answers and pictures are sent by FormSubmit to the club's email.
   // Ticked boxes are joined into one line, and pictures are made smaller before sending
   // (FormSubmit takes at most 10 MB per message).
-  const VB_MAX = 5, VB_LIMIT = 9.5e6;
+  const VB_MAX = 10, VB_LIMIT = 9.5e6;
   let vbFiles = [];
   const vbForm = () => $("#vbForm");
   const canSwapFiles = (() => { try { new DataTransfer(); return true; } catch { return false; } })();

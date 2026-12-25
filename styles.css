@@ -673,3 +673,9 @@ input:checked + .vb-box .ic, .vb-look input:checked ~ .vb-look-name .vb-box .ic 
 @media (hover: hover) {
   .vb-check:hover, .vb-look:hover { border-color: var(--rose); }
 }
+
+/* "Pay in one tap with Apple Pay / Google Pay / Card" under the Book button */
+.paywith { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; }
+.paywith-label { width: 100%; text-align: center; font-size: .78rem; color: var(--muted); }
+.pay-badge { display: inline-flex; align-items: center; min-height: 30px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line); background: #fff; font-size: .8rem; font-weight: 600; color: var(--ink); letter-spacing: .01em; }
+.pay-apple { background: #000; border-color: #000; color: #fff; }
