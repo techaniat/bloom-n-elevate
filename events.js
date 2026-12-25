@@ -89,7 +89,7 @@ window.EVENTS = [
     priceStage: 0,
     // false = the site shows "Booking opens soon" instead of the Book button.
     // Set it to true once Square has verified the account (the links don't open before that).
-    bookingOpen: false,
+    bookingOpen: true,
     currency: "CAD",
     capacity: null,        // e.g. 20
     spotsLeft: null,       // update this as spots sell (0 = sold out)
