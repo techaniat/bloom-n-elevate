@@ -19,7 +19,7 @@ window.SITE = {
 
 window.EVENTS = [
   /* ------------------------------------------------------------------------
-     PILATES, VISION BOARDS & COCOA · Saturday 2 January 2027
+     PILATES, VISION BOARDS & COCOA · Saturday 9 January 2027
      Tickets are sold with Square payment links (one per price stage, below).
      Optional: the number of spots (capacity / spotsLeft) for the "spots left" bar.
      ------------------------------------------------------------------------ */
@@ -27,7 +27,7 @@ window.EVENTS = [
     id: "pilates-vision-boards-cocoa",
     image: "images/event-vision-board.jpg", // cover photo: a landscape picture in the images folder ("" = no photo)
     sample: false,
-    date: "2027-01-02",
+    date: "2027-01-09",
     start: "11:00",
     end: "14:00",
     theme: "rose",         // card colour: blush | rose | berry | cream | lilac
