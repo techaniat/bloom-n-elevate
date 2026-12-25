@@ -79,12 +79,13 @@ window.EVENTS = [
     venue: { name: "Studio Caravane", area: "", address: "", mapUrl: "" }, // add the street address and a Google Maps link if you want them shown
     instructor: { name: "", bio: { en: "", fr: "" } },
     // Ticket prices in stages, each with its own Square payment link.
-    // priceStage says which one is on sale now: 0 = early bird, 1 = second stage,
-    // 2 = final. To move to the next price, just change priceStage.
+    // "from" = the first day (Montréal time) of that price: the site switches by itself
+    // on those dates (same dates as Eventbrite's automatic price rules).
+    // Without any "from" dates, priceStage says which one is on sale: 0 = early bird, 1 = second, 2 = final.
     priceTiers: [
       { label: { en: "Early bird", fr: "Lève-tôt" }, price: 34.99, bookingUrl: "https://square.link/u/mAxgmyw5" },
-      { label: { en: "Second stage", fr: "Deuxième phase" }, price: 49.99, bookingUrl: "https://square.link/u/Vap4npTX" },
-      { label: { en: "Final", fr: "Prix final" }, price: 59.99, bookingUrl: "https://square.link/u/MblmDhCA" }
+      { label: { en: "Second stage", fr: "Deuxième phase" }, price: 49.99, from: "2027-01-01", bookingUrl: "https://square.link/u/Vap4npTX" },
+      { label: { en: "Final", fr: "Prix final" }, price: 59.99, from: "2027-01-06", bookingUrl: "https://square.link/u/MblmDhCA" }
     ],
     priceStage: 0,
     // false = the site shows "Booking opens soon" instead of the Book button.

@@ -20,7 +20,7 @@
       "title.home": "Bloom N Elevate · Wellness & creative club in Montréal", "title.about": "Who we are · Bloom N Elevate", "title.events": "Events · Bloom N Elevate",
       "title.vision": "Your 2027 vision board · Bloom N Elevate",
       "presents": "Bloom N Elevate presents", "m.tickets": "Tickets",
-      "tier.now": "Now", "tier.ended": "Ended", "tier.later": "Later", "price.then": "then {p}",
+      "tier.now": "Now", "tier.ended": "Ended", "tier.later": "Later", "tier.from": "From {d}", "tier.until": "Until {d}", "price.then": "then {p}",
       "vb.eyebrow": "Bloom N Elevate · Vision board preferences", "vb.title": "Your 2027 Vision ♡",
       "vb.lead": "We'd love to make your vision board feel personal to you!",
       "vb.sub": "For our Pilates, Vision Boards & Cocoa gathering. This form is completely optional: we'll have plenty of inspiration and materials prepared, so absolutely no pressure.",
@@ -125,7 +125,7 @@
       "title.home": "Bloom N Elevate · Club bien-être et créatif à Montréal", "title.about": "Qui on est · Bloom N Elevate", "title.events": "Événements · Bloom N Elevate",
       "title.vision": "Ton tableau de vision 2027 · Bloom N Elevate",
       "presents": "Bloom N Elevate présente", "m.tickets": "Billets",
-      "tier.now": "En ce moment", "tier.ended": "Terminé", "tier.later": "Ensuite", "price.then": "ensuite {p}",
+      "tier.now": "En ce moment", "tier.ended": "Terminé", "tier.later": "Ensuite", "tier.from": "Dès le {d}", "tier.until": "Jusqu'au {d}", "price.then": "ensuite {p}",
       "vb.eyebrow": "Bloom N Elevate · Préférences pour ton tableau de vision", "vb.title": "Ta vision 2027 ♡",
       "vb.lead": "On aimerait que ton tableau de vision te ressemble !",
       "vb.sub": "Pour notre rencontre Pilates, tableaux de vision et chocolat chaud. Ce formulaire est complètement facultatif : on aura plein d'inspiration et de matériel, alors aucune pression.",
@@ -297,7 +297,32 @@
   }
   // price stages (early bird, second stage, final): priceTiers + priceStage in events.js
   const tiers = (e) => (Array.isArray(e.priceTiers) && e.priceTiers.length ? e.priceTiers : null);
-  const stage = (e) => Math.min(Math.max(Number(e.priceStage) || 0, 0), tiers(e).length - 1);
+  // Today's date in Montréal, as "YYYY-MM-DD"
+  const todayMtl = () => {
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { timeZone: "America/Toronto", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+    return `${p.year}-${p.month}-${p.day}`;
+  };
+  // The stage on sale now: by the tiers' "from" dates when they have them, otherwise by priceStage
+  const stage = (e) => {
+    const list = tiers(e);
+    if (list.some((x) => x.from)) {
+      const d = todayMtl();
+      let s = 0;
+      list.forEach((x, i) => { if (!x.from || x.from <= d) s = i; });
+      return s;
+    }
+    return Math.min(Math.max(Number(e.priceStage) || 0, 0), list.length - 1);
+  };
+  // "2027-01-01" -> "Jan 1" / "1er janv."; dayBefore gives the day before (the last day of the previous price)
+  const tierDay = (iso, dayBefore) => {
+    const dt = new Date(iso + "T12:00:00Z");
+    if (dayBefore) dt.setUTCDate(dt.getUTCDate() - 1);
+    if (lang === "fr") {
+      const day = dt.getUTCDate();
+      return `${day === 1 ? "1er" : day} ${new Intl.DateTimeFormat("fr-CA", { month: "short", timeZone: "UTC" }).format(dt)}`;
+    }
+    return new Intl.DateTimeFormat("en-CA", { month: "short", day: "numeric", timeZone: "UTC" }).format(dt);
+  };
   const tierNow = (e) => (tiers(e) ? tiers(e)[stage(e)] : null);
   const money = (n, e) => new Intl.NumberFormat(locale(), { style: "currency", currency: e.currency || "CAD", minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }).format(n);
   function fmtPrice(e) {
@@ -312,11 +337,17 @@
     const later = tiers(e).slice(stage(e) + 1).map((x) => money(x.price, e)).join(" · ");
     return `${L(now.label)} · ${fmtPrice(e)}${later ? ` (${t("price.then").replace("{p}", later)})` : ""}`;
   }
+  function tierState(e, x, i, st) {
+    if (i < st) return t("tier.ended");
+    const next = tiers(e)[i + 1];
+    if (i === st) return next && next.from ? t("tier.until").replace("{d}", tierDay(next.from, true)) : t("tier.now");
+    return x.from ? t("tier.from").replace("{d}", tierDay(x.from)) : t("tier.later");
+  }
   function tiersHtml(e) {
     if (!tiers(e)) return "";
     const st = stage(e);
     return `<h4>${esc(t("m.tickets"))}</h4><ul class="tiers">${tiers(e).map((x, i) =>
-      `<li class="${i < st ? "is-ended" : i === st ? "is-now" : "is-later"}"><span class="tier-name">${esc(L(x.label))}</span><span class="tier-price">${esc(money(x.price, e))}</span><span class="tier-state">${esc(t(i < st ? "tier.ended" : i === st ? "tier.now" : "tier.later"))}</span></li>`).join("")}</ul>`;
+      `<li class="${i < st ? "is-ended" : i === st ? "is-now" : "is-later"}"><span class="tier-name">${esc(L(x.label))}</span><span class="tier-price">${esc(money(x.price, e))}</span><span class="tier-state">${esc(tierState(e, x, i, st))}</span></li>`).join("")}</ul>`;
   }
   // included items written "Title — details": the title shows in bold
   const inclParts = (s) => { const i = String(s).indexOf(" — "); return i < 0 ? [String(s), ""] : [s.slice(0, i), s.slice(i + 3)]; };
